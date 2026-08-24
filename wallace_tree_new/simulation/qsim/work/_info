@@ -1,0 +1,157 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\summer_time\wallace_tree_new\simulation\qsim
+vwallace32x32
+Z1 IcNJTYn4WD37d=80UY]Z]`2
+Z2 V0Umb9bE3eNPXPP61MjbzN3
+Z3 dC:\summer_time\wallace_tree_new\simulation\qsim
+Z4 w1786442801
+Z5 8wallace32x32.vo
+Z6 Fwallace32x32.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 !s100 0VB7cFR>@>=nCMKYj6F:53
+Z10 !s108 1786442802.487000
+Z11 !s107 wallace32x32.vo|
+Z12 !s90 -work|work|wallace32x32.vo|
+!i10b 1
+!s85 0
+!s101 -O0
+vwallace32x32_ff
+Z13 I:fTD3h>FMRJQRkKCI]QYi3
+Z14 VDLE7WQ3d_IAjdzoi=54YT1
+R3
+Z15 w1787517254
+R5
+R6
+L0 31
+R7
+r1
+31
+R12
+R8
+!i10b 1
+Z16 !s100 e[E`job]LIBVOi2HTh2TS1
+!s85 0
+Z17 !s108 1787517255.434000
+R11
+!s101 -O0
+vwallace32x32_ff_vlg_check_tst
+!i10b 1
+Z18 !s100 N85>QVYRYL3HkmWcnc?NU1
+Z19 IV^O7jY^<OM>@EcfPgT6a_1
+Z20 V;khiAfI5`0Ve7UzdRJoQj0
+R3
+Z21 w1787517253
+Z22 8wallace32x32.vt
+Z23 Fwallace32x32.vt
+L0 63
+R7
+r1
+!s85 0
+31
+Z24 !s108 1787517255.672000
+Z25 !s107 wallace32x32.vt|
+Z26 !s90 -work|work|wallace32x32.vt|
+!s101 -O0
+R8
+vwallace32x32_ff_vlg_sample_tst
+!i10b 1
+Z27 !s100 ^<UanVOh20bG6dT^XP<I82
+Z28 IAm@S8mQ^AKlX]<HNV=Daa1
+Z29 Vc2R`4;khk2VVB];>AIlP22
+R3
+R21
+R22
+R23
+L0 29
+R7
+r1
+!s85 0
+31
+R24
+R25
+R26
+!s101 -O0
+R8
+vwallace32x32_ff_vlg_vec_tst
+!i10b 1
+Z30 !s100 5fjzz2?<3HKlb4ZDhB8OX3
+Z31 IfM0fOdbdn:[LDDjAQ[`X23
+Z32 V9T_==jRQHC?@]FFNkCf]o1
+R3
+R21
+R22
+R23
+Z33 L0 1291
+R7
+r1
+!s85 0
+31
+R24
+R25
+R26
+!s101 -O0
+R8
+vwallace32x32_vlg_check_tst
+Z34 IUQzYULZYTf@4Cg<kK<<e60
+Z35 V^K>RzD;T5<<0jhz49=R>23
+R3
+Z36 w1786442800
+R22
+R23
+L0 59
+R7
+r1
+31
+Z37 !s108 1786442802.727000
+Z38 !s107 wallace32x32.vt|
+R26
+R8
+Z39 !s100 o?5PEIYT4Rj6VkhjZ6nYJ2
+!i10b 1
+!s85 0
+!s101 -O0
+vwallace32x32_vlg_sample_tst
+Z40 IiPNnA=NFD0W=VzA3HzED83
+Z41 VlU8]]^Zeb7f2Fh<ZPS?Cd1
+R3
+R36
+R22
+R23
+L0 29
+R7
+r1
+31
+R37
+R38
+R26
+R8
+Z42 !s100 EB0UUES:@0l@DEb<`_c391
+!i10b 1
+!s85 0
+!s101 -O0
+vwallace32x32_vlg_vec_tst
+Z43 IjfkO3C8=P=eL^];TY4e=Q1
+Z44 VeFSoVUi5EdJb2jQ36djZJ0
+R3
+R36
+R22
+R23
+Z45 L0 1287
+R7
+r1
+31
+R37
+R38
+R26
+R8
+Z46 !s100 Z?[RJ@TM9IW_>=UJR`8Xf3
+!i10b 1
+!s85 0
+!s101 -O0

@@ -1,0 +1,526 @@
+# do dadda.do 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module dadda32x32_ff
+# 
+# Top level modules:
+# 	dadda32x32_ff
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module dadda32x32_ff_vlg_sample_tst
+# -- Compiling module dadda32x32_ff_vlg_check_tst
+# -- Compiling module dadda32x32_ff_vlg_vec_tst
+# 
+# Top level modules:
+# 	dadda32x32_ff_vlg_vec_tst
+# vsim -L cycloneii_ver -L altera_ver -L altera_mf_ver -L 220model_ver -L sgate -c -t 1ps -novopt work.dadda32x32_ff_vlg_vec_tst 
+# Loading work.dadda32x32_ff_vlg_vec_tst
+# Loading work.dadda32x32_ff
+# Loading cycloneii_ver.cycloneii_lcell_comb
+# Loading cycloneii_ver.cycloneii_io
+# Loading cycloneii_ver.cycloneii_mux21
+# Loading cycloneii_ver.cycloneii_dffe
+# Loading cycloneii_ver.cycloneii_asynch_io
+# Loading cycloneii_ver.cycloneii_clkctrl
+# Loading cycloneii_ver.cycloneii_mux41
+# Loading cycloneii_ver.cycloneii_ena_reg
+# Loading cycloneii_ver.cycloneii_lcell_ff
+# Loading work.dadda32x32_ff_vlg_sample_tst
+# Loading work.dadda32x32_ff_vlg_check_tst
+# SDF 10.1d Compiler 2012.11 Nov  2 2012
+# 
+# Loading instances from dadda_v.sdo
+# Loading cycloneii_ver.CYCLONEII_PRIM_DFFE
+# ** Warning: Design size of 4 instances exceeds ModelSim ALTERA recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim Altera version. Expect performance to be adversely affected.
+# Loading timing data from dadda_v.sdo
+# ** Note: (vsim-3587) SDF Backannotation Successfully Completed.
+#    Time: 0 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst File: dadda.vt
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:17647 ps, datain:17656 ps, 266 ps );
+#    Time: 17656 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:17655 ps, datain:17746 ps, 266 ps );
+#    Time: 17746 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:17659 ps, datain:17801 ps, 266 ps );
+#    Time: 17801 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:17647 ps, datain:17876 ps, 266 ps );
+#    Time: 17876 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:17658 ps, datain:17922 ps, 266 ps );
+#    Time: 17922 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:37664 ps, datain:37727 ps, 266 ps );
+#    Time: 37727 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57659 ps, datain:57669 ps, 266 ps );
+#    Time: 57669 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[49]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57659 ps, datain:57674 ps, 266 ps );
+#    Time: 57674 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[51]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57667 ps, datain:57741 ps, 266 ps );
+#    Time: 57741 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57671 ps, datain:57755 ps, 266 ps );
+#    Time: 57755 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57637 ps, datain:57762 ps, 266 ps );
+#    Time: 57762 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:57659 ps, datain:57863 ps, 266 ps );
+#    Time: 57863 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:77657 ps, datain:77697 ps, 266 ps );
+#    Time: 77697 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[22]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:77664 ps, datain:77697 ps, 266 ps );
+#    Time: 77697 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:77647 ps, datain:77711 ps, 266 ps );
+#    Time: 77711 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[30]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:97637 ps, datain:97661 ps, 266 ps );
+#    Time: 97661 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:97647 ps, datain:97701 ps, 266 ps );
+#    Time: 97701 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[24]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:97659 ps, datain:97743 ps, 266 ps );
+#    Time: 97743 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[57]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117671 ps, datain:117748 ps, 266 ps );
+#    Time: 117748 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117657 ps, datain:117808 ps, 266 ps );
+#    Time: 117808 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[23]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117648 ps, datain:117836 ps, 266 ps );
+#    Time: 117836 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117637 ps, datain:117854 ps, 266 ps );
+#    Time: 117854 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117659 ps, datain:117868 ps, 266 ps );
+#    Time: 117868 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[54]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:117647 ps, datain:117911 ps, 266 ps );
+#    Time: 117911 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:137671 ps, datain:137707 ps, 266 ps );
+#    Time: 137707 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:137658 ps, datain:137754 ps, 266 ps );
+#    Time: 137754 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:137655 ps, datain:137773 ps, 266 ps );
+#    Time: 137773 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:137657 ps, datain:137921 ps, 266 ps );
+#    Time: 137921 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[23]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:157664 ps, datain:157789 ps, 266 ps );
+#    Time: 157789 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:157659 ps, datain:157863 ps, 266 ps );
+#    Time: 157863 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[49]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:157647 ps, datain:157877 ps, 266 ps );
+#    Time: 157877 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:157660 ps, datain:157922 ps, 266 ps );
+#    Time: 157922 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[50]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:177671 ps, datain:177804 ps, 266 ps );
+#    Time: 177804 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:177653 ps, datain:177815 ps, 266 ps );
+#    Time: 177815 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[32]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:177655 ps, datain:177816 ps, 266 ps );
+#    Time: 177816 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:177667 ps, datain:177873 ps, 266 ps );
+#    Time: 177873 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197659 ps, datain:197685 ps, 266 ps );
+#    Time: 197685 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197671 ps, datain:197704 ps, 266 ps );
+#    Time: 197704 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197653 ps, datain:197736 ps, 266 ps );
+#    Time: 197736 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[32]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197648 ps, datain:197754 ps, 266 ps );
+#    Time: 197754 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197667 ps, datain:197878 ps, 266 ps );
+#    Time: 197878 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197647 ps, datain:197879 ps, 266 ps );
+#    Time: 197879 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197648 ps, datain:197903 ps, 266 ps );
+#    Time: 197903 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:197671 ps, datain:197914 ps, 266 ps );
+#    Time: 197914 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217658 ps, datain:217698 ps, 266 ps );
+#    Time: 217698 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217667 ps, datain:217753 ps, 266 ps );
+#    Time: 217753 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217659 ps, datain:217817 ps, 266 ps );
+#    Time: 217817 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217658 ps, datain:217875 ps, 266 ps );
+#    Time: 217875 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217664 ps, datain:217909 ps, 266 ps );
+#    Time: 217909 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:217667 ps, datain:217914 ps, 266 ps );
+#    Time: 217914 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257664 ps, datain:257691 ps, 266 ps );
+#    Time: 257691 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257647 ps, datain:257847 ps, 266 ps );
+#    Time: 257847 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257659 ps, datain:257851 ps, 266 ps );
+#    Time: 257851 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257657 ps, datain:257858 ps, 266 ps );
+#    Time: 257858 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[22]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257664 ps, datain:257891 ps, 266 ps );
+#    Time: 257891 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257655 ps, datain:257895 ps, 266 ps );
+#    Time: 257895 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257647 ps, datain:257906 ps, 266 ps );
+#    Time: 257906 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:257667 ps, datain:257907 ps, 266 ps );
+#    Time: 257907 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:277647 ps, datain:277684 ps, 266 ps );
+#    Time: 277684 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:277671 ps, datain:277718 ps, 266 ps );
+#    Time: 277718 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:277680 ps, datain:277752 ps, 266 ps );
+#    Time: 277752 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[18]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:277665 ps, datain:277832 ps, 266 ps );
+#    Time: 277832 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[58]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:297637 ps, datain:297702 ps, 266 ps );
+#    Time: 297702 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:297659 ps, datain:297804 ps, 266 ps );
+#    Time: 297804 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[54]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:297667 ps, datain:297926 ps, 266 ps );
+#    Time: 297926 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317648 ps, datain:317778 ps, 266 ps );
+#    Time: 317778 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317671 ps, datain:317781 ps, 266 ps );
+#    Time: 317781 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317659 ps, datain:317817 ps, 266 ps );
+#    Time: 317817 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317648 ps, datain:317823 ps, 266 ps );
+#    Time: 317823 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317659 ps, datain:317861 ps, 266 ps );
+#    Time: 317861 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:317648 ps, datain:317903 ps, 266 ps );
+#    Time: 317903 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:337647 ps, datain:337784 ps, 266 ps );
+#    Time: 337784 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[24]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:337648 ps, datain:337841 ps, 266 ps );
+#    Time: 337841 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:337658 ps, datain:337846 ps, 266 ps );
+#    Time: 337846 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:337671 ps, datain:337851 ps, 266 ps );
+#    Time: 337851 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:337680 ps, datain:337892 ps, 266 ps );
+#    Time: 337892 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[19]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:357637 ps, datain:357838 ps, 266 ps );
+#    Time: 357838 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:357659 ps, datain:357871 ps, 266 ps );
+#    Time: 357871 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[52]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:377637 ps, datain:377744 ps, 266 ps );
+#    Time: 377744 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:377665 ps, datain:377910 ps, 266 ps );
+#    Time: 377910 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[59]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:397637 ps, datain:397693 ps, 266 ps );
+#    Time: 397693 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:397671 ps, datain:397796 ps, 266 ps );
+#    Time: 397796 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:417664 ps, datain:417725 ps, 266 ps );
+#    Time: 417725 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:417647 ps, datain:417755 ps, 266 ps );
+#    Time: 417755 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:417667 ps, datain:417759 ps, 266 ps );
+#    Time: 417759 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:417667 ps, datain:417825 ps, 266 ps );
+#    Time: 417825 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437647 ps, datain:437662 ps, 266 ps );
+#    Time: 437662 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437664 ps, datain:437709 ps, 266 ps );
+#    Time: 437709 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437655 ps, datain:437731 ps, 266 ps );
+#    Time: 437731 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437648 ps, datain:437738 ps, 266 ps );
+#    Time: 437738 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437655 ps, datain:437749 ps, 266 ps );
+#    Time: 437749 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437637 ps, datain:437755 ps, 266 ps );
+#    Time: 437755 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437647 ps, datain:437768 ps, 266 ps );
+#    Time: 437768 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437667 ps, datain:437810 ps, 266 ps );
+#    Time: 437810 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437667 ps, datain:437826 ps, 266 ps );
+#    Time: 437826 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:437647 ps, datain:437879 ps, 266 ps );
+#    Time: 437879 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[30]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:457655 ps, datain:457760 ps, 266 ps );
+#    Time: 457760 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:457667 ps, datain:457769 ps, 266 ps );
+#    Time: 457769 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:457664 ps, datain:457849 ps, 266 ps );
+#    Time: 457849 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:477657 ps, datain:477698 ps, 266 ps );
+#    Time: 477698 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[14]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:477671 ps, datain:477704 ps, 266 ps );
+#    Time: 477704 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:477671 ps, datain:477735 ps, 266 ps );
+#    Time: 477735 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:477648 ps, datain:477790 ps, 266 ps );
+#    Time: 477790 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:477648 ps, datain:477800 ps, 266 ps );
+#    Time: 477800 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:497659 ps, datain:497671 ps, 266 ps );
+#    Time: 497671 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[51]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:497667 ps, datain:497694 ps, 266 ps );
+#    Time: 497694 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:497671 ps, datain:497772 ps, 266 ps );
+#    Time: 497772 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:497659 ps, datain:497867 ps, 266 ps );
+#    Time: 497867 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[52]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:497664 ps, datain:497886 ps, 266 ps );
+#    Time: 497886 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:517659 ps, datain:517757 ps, 266 ps );
+#    Time: 517757 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[49]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:517647 ps, datain:517768 ps, 266 ps );
+#    Time: 517768 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:517659 ps, datain:517823 ps, 266 ps );
+#    Time: 517823 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[52]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:517667 ps, datain:517857 ps, 266 ps );
+#    Time: 517857 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:517671 ps, datain:517925 ps, 266 ps );
+#    Time: 517925 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:537647 ps, datain:537783 ps, 266 ps );
+#    Time: 537783 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:537659 ps, datain:537844 ps, 266 ps );
+#    Time: 537844 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[56]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:537655 ps, datain:537874 ps, 266 ps );
+#    Time: 537874 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:537667 ps, datain:537887 ps, 266 ps );
+#    Time: 537887 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557648 ps, datain:557649 ps, 266 ps );
+#    Time: 557649 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557664 ps, datain:557684 ps, 266 ps );
+#    Time: 557684 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557667 ps, datain:557699 ps, 266 ps );
+#    Time: 557699 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557655 ps, datain:557731 ps, 266 ps );
+#    Time: 557731 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557658 ps, datain:557733 ps, 266 ps );
+#    Time: 557733 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557648 ps, datain:557765 ps, 266 ps );
+#    Time: 557765 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557667 ps, datain:557828 ps, 266 ps );
+#    Time: 557828 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:557659 ps, datain:557828 ps, 266 ps );
+#    Time: 557828 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[57]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:577671 ps, datain:577787 ps, 266 ps );
+#    Time: 577787 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:577680 ps, datain:577829 ps, 266 ps );
+#    Time: 577829 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[19]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:577648 ps, datain:577843 ps, 266 ps );
+#    Time: 577843 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[33]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597648 ps, datain:597782 ps, 266 ps );
+#    Time: 597782 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597667 ps, datain:597800 ps, 266 ps );
+#    Time: 597800 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597637 ps, datain:597843 ps, 266 ps );
+#    Time: 597843 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597657 ps, datain:597869 ps, 266 ps );
+#    Time: 597869 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[22]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597671 ps, datain:597872 ps, 266 ps );
+#    Time: 597872 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597667 ps, datain:597874 ps, 266 ps );
+#    Time: 597874 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597664 ps, datain:597900 ps, 266 ps );
+#    Time: 597900 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597667 ps, datain:597905 ps, 266 ps );
+#    Time: 597905 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:597680 ps, datain:597913 ps, 266 ps );
+#    Time: 597913 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[18]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617659 ps, datain:617708 ps, 266 ps );
+#    Time: 617708 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[55]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617667 ps, datain:617727 ps, 266 ps );
+#    Time: 617727 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617658 ps, datain:617760 ps, 266 ps );
+#    Time: 617760 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617659 ps, datain:617779 ps, 266 ps );
+#    Time: 617779 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617655 ps, datain:617848 ps, 266 ps );
+#    Time: 617848 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:617671 ps, datain:617851 ps, 266 ps );
+#    Time: 617851 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637665 ps, datain:637669 ps, 266 ps );
+#    Time: 637669 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[59]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637671 ps, datain:637688 ps, 266 ps );
+#    Time: 637688 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637671 ps, datain:637715 ps, 266 ps );
+#    Time: 637715 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637637 ps, datain:637849 ps, 266 ps );
+#    Time: 637849 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[25]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637659 ps, datain:637895 ps, 266 ps );
+#    Time: 637895 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[51]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637647 ps, datain:637896 ps, 266 ps );
+#    Time: 637896 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637664 ps, datain:637917 ps, 266 ps );
+#    Time: 637917 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:637667 ps, datain:637924 ps, 266 ps );
+#    Time: 637924 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657655 ps, datain:657669 ps, 266 ps );
+#    Time: 657669 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657647 ps, datain:657712 ps, 266 ps );
+#    Time: 657712 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657665 ps, datain:657749 ps, 266 ps );
+#    Time: 657749 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[62]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657665 ps, datain:657773 ps, 266 ps );
+#    Time: 657773 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[61]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657659 ps, datain:657775 ps, 266 ps );
+#    Time: 657775 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[49]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:657671 ps, datain:657936 ps, 266 ps );
+#    Time: 657936 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:677667 ps, datain:677669 ps, 266 ps );
+#    Time: 677669 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:677648 ps, datain:677733 ps, 266 ps );
+#    Time: 677733 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:677647 ps, datain:677767 ps, 266 ps );
+#    Time: 677767 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:677637 ps, datain:677858 ps, 266 ps );
+#    Time: 677858 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[25]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:697637 ps, datain:697659 ps, 266 ps );
+#    Time: 697659 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:697637 ps, datain:697722 ps, 266 ps );
+#    Time: 697722 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[25]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:697648 ps, datain:697733 ps, 266 ps );
+#    Time: 697733 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[34]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:697667 ps, datain:697736 ps, 266 ps );
+#    Time: 697736 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:697655 ps, datain:697786 ps, 266 ps );
+#    Time: 697786 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717648 ps, datain:717678 ps, 266 ps );
+#    Time: 717678 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717659 ps, datain:717700 ps, 266 ps );
+#    Time: 717700 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717637 ps, datain:717721 ps, 266 ps );
+#    Time: 717721 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717664 ps, datain:717792 ps, 266 ps );
+#    Time: 717792 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717637 ps, datain:717795 ps, 266 ps );
+#    Time: 717795 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717647 ps, datain:717808 ps, 266 ps );
+#    Time: 717808 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[30]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717667 ps, datain:717825 ps, 266 ps );
+#    Time: 717825 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717667 ps, datain:717845 ps, 266 ps );
+#    Time: 717845 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:717653 ps, datain:717863 ps, 266 ps );
+#    Time: 717863 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[32]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:737660 ps, datain:737707 ps, 266 ps );
+#    Time: 737707 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[50]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:737667 ps, datain:737900 ps, 266 ps );
+#    Time: 737900 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:737667 ps, datain:737905 ps, 266 ps );
+#    Time: 737905 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757659 ps, datain:757677 ps, 266 ps );
+#    Time: 757677 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[52]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757658 ps, datain:757793 ps, 266 ps );
+#    Time: 757793 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[20]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757637 ps, datain:757803 ps, 266 ps );
+#    Time: 757803 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[26]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757664 ps, datain:757832 ps, 266 ps );
+#    Time: 757832 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[46]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757647 ps, datain:757841 ps, 266 ps );
+#    Time: 757841 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:757637 ps, datain:757881 ps, 266 ps );
+#    Time: 757881 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:777658 ps, datain:777816 ps, 266 ps );
+#    Time: 777816 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:777659 ps, datain:777828 ps, 266 ps );
+#    Time: 777828 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[53]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797637 ps, datain:797693 ps, 266 ps );
+#    Time: 797693 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797664 ps, datain:797694 ps, 266 ps );
+#    Time: 797694 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797658 ps, datain:797694 ps, 266 ps );
+#    Time: 797694 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797664 ps, datain:797732 ps, 266 ps );
+#    Time: 797732 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797667 ps, datain:797790 ps, 266 ps );
+#    Time: 797790 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797647 ps, datain:797839 ps, 266 ps );
+#    Time: 797839 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:797660 ps, datain:797920 ps, 266 ps );
+#    Time: 797920 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[50]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817659 ps, datain:817688 ps, 266 ps );
+#    Time: 817688 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[51]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817659 ps, datain:817727 ps, 266 ps );
+#    Time: 817727 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[54]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817647 ps, datain:817799 ps, 266 ps );
+#    Time: 817799 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817660 ps, datain:817830 ps, 266 ps );
+#    Time: 817830 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[50]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817667 ps, datain:817834 ps, 266 ps );
+#    Time: 817834 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817647 ps, datain:817860 ps, 266 ps );
+#    Time: 817860 ps  Iteration: 1  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[24]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817647 ps, datain:817866 ps, 266 ps );
+#    Time: 817866 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:817659 ps, datain:817917 ps, 266 ps );
+#    Time: 817917 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[56]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:837653 ps, datain:837690 ps, 266 ps );
+#    Time: 837690 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[32]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:837667 ps, datain:837742 ps, 266 ps );
+#    Time: 837742 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[37]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:837637 ps, datain:837750 ps, 266 ps );
+#    Time: 837750 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[27]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:837655 ps, datain:837752 ps, 266 ps );
+#    Time: 837752 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:837648 ps, datain:837887 ps, 266 ps );
+#    Time: 837887 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[35]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:857667 ps, datain:857750 ps, 266 ps );
+#    Time: 857750 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:857647 ps, datain:857852 ps, 266 ps );
+#    Time: 857852 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:857655 ps, datain:857870 ps, 266 ps );
+#    Time: 857870 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:857659 ps, datain:857906 ps, 266 ps );
+#    Time: 857906 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[52]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877647 ps, datain:877699 ps, 266 ps );
+#    Time: 877699 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[31]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877647 ps, datain:877760 ps, 266 ps );
+#    Time: 877760 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[29]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877667 ps, datain:877813 ps, 266 ps );
+#    Time: 877813 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877658 ps, datain:877820 ps, 266 ps );
+#    Time: 877820 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877659 ps, datain:877896 ps, 266 ps );
+#    Time: 877896 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877664 ps, datain:877911 ps, 266 ps );
+#    Time: 877911 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[41]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:877657 ps, datain:877917 ps, 266 ps );
+#    Time: 877917 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[14]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:897647 ps, datain:897702 ps, 266 ps );
+#    Time: 897702 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:897667 ps, datain:897749 ps, 266 ps );
+#    Time: 897749 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[39]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:897667 ps, datain:897811 ps, 266 ps );
+#    Time: 897811 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:897657 ps, datain:897846 ps, 266 ps );
+#    Time: 897846 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[15]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:897655 ps, datain:897860 ps, 266 ps );
+#    Time: 897860 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[40]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:917657 ps, datain:917726 ps, 266 ps );
+#    Time: 917726 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[23]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:917658 ps, datain:917830 ps, 266 ps );
+#    Time: 917830 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:917664 ps, datain:917882 ps, 266 ps );
+#    Time: 917882 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937671 ps, datain:937763 ps, 266 ps );
+#    Time: 937763 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[43]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937658 ps, datain:937767 ps, 266 ps );
+#    Time: 937767 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[21]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937665 ps, datain:937768 ps, 266 ps );
+#    Time: 937768 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[61]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937647 ps, datain:937837 ps, 266 ps );
+#    Time: 937837 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[24]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937647 ps, datain:937875 ps, 266 ps );
+#    Time: 937875 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[30]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:937671 ps, datain:937936 ps, 266 ps );
+#    Time: 937936 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[45]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:957664 ps, datain:957695 ps, 266 ps );
+#    Time: 957695 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[47]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:957667 ps, datain:957883 ps, 266 ps );
+#    Time: 957883 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[38]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:957671 ps, datain:957908 ps, 266 ps );
+#    Time: 957908 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[42]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:977667 ps, datain:977716 ps, 266 ps );
+#    Time: 977716 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:977647 ps, datain:977768 ps, 266 ps );
+#    Time: 977768 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[28]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:997637 ps, datain:997652 ps, 266 ps );
+#    Time: 997652 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[25]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:997659 ps, datain:997749 ps, 266 ps );
+#    Time: 997749 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[48]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:997655 ps, datain:997843 ps, 266 ps );
+#    Time: 997843 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[44]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:997667 ps, datain:997850 ps, 266 ps );
+#    Time: 997850 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[36]~reg0 
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/../altera/verilog/src/cycloneii_atoms.v(5351): $hold( posedge clk &&& nosloadsclr:997680 ps, datain:997892 ps, 266 ps );
+#    Time: 997892 ps  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/i1/\Result[19]~reg0 
+# Simulation passed !
+# ** Note: $finish    : dadda.vt(1287)
+#    Time: 1 us  Iteration: 0  Instance: /dadda32x32_ff_vlg_vec_tst/tb_out

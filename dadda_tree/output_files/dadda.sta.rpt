@@ -1,0 +1,1844 @@
+TimeQuest Timing Analyzer report for dadda
+Mon Aug 24 17:02:25 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. SDC File List
+  5. Clocks
+  6. Slow Model Fmax Summary
+  7. Slow Model Setup Summary
+  8. Slow Model Hold Summary
+  9. Slow Model Recovery Summary
+ 10. Slow Model Removal Summary
+ 11. Slow Model Minimum Pulse Width Summary
+ 12. Slow Model Setup: 'clk'
+ 13. Slow Model Hold: 'clk'
+ 14. Slow Model Minimum Pulse Width: 'clk'
+ 15. Setup Times
+ 16. Hold Times
+ 17. Clock to Output Times
+ 18. Minimum Clock to Output Times
+ 19. Fast Model Setup Summary
+ 20. Fast Model Hold Summary
+ 21. Fast Model Recovery Summary
+ 22. Fast Model Removal Summary
+ 23. Fast Model Minimum Pulse Width Summary
+ 24. Fast Model Setup: 'clk'
+ 25. Fast Model Hold: 'clk'
+ 26. Fast Model Minimum Pulse Width: 'clk'
+ 27. Setup Times
+ 28. Hold Times
+ 29. Clock to Output Times
+ 30. Minimum Clock to Output Times
+ 31. Multicorner Timing Analysis Summary
+ 32. Setup Times
+ 33. Hold Times
+ 34. Clock to Output Times
+ 35. Minimum Clock to Output Times
+ 36. Setup Transfers
+ 37. Hold Transfers
+ 38. Report TCCS
+ 39. Report RSKM
+ 40. Unconstrained Paths
+ 41. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; dadda                                                             ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C35F672C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 8      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------+
+; SDC File List                                     ;
++---------------+--------+--------------------------+
+; SDC File Path ; Status ; Read at                  ;
++---------------+--------+--------------------------+
+; dadda.sdc     ; OK     ; Mon Aug 24 17:02:25 2026 ;
++---------------+--------+--------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; clk        ; Base ; 23.000 ; 43.48 MHz ; 0.000 ; 11.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk } ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++-------------------------------------------------+
+; Slow Model Fmax Summary                         ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 47.78 MHz ; 47.78 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-------------------------------+
+; Slow Model Setup Summary      ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; clk   ; 2.071 ; 0.000         ;
++-------+-------+---------------+
+
+
++-------------------------------+
+; Slow Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; clk   ; 0.941 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; clk   ; 10.500 ; 0.000                 ;
++-------+--------+-----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'clk'                                                                                   ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node ; To Node         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; 2.071 ; A_reg[7]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.948     ;
+; 2.073 ; A_reg[7]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.946     ;
+; 2.074 ; A_reg[7]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.945     ;
+; 2.170 ; B_reg[8]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.847     ;
+; 2.172 ; B_reg[8]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.845     ;
+; 2.173 ; B_reg[8]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.844     ;
+; 2.223 ; A_reg[1]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.798     ;
+; 2.225 ; A_reg[1]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.796     ;
+; 2.226 ; A_reg[1]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.795     ;
+; 2.245 ; A_reg[2]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.775     ;
+; 2.247 ; A_reg[2]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.773     ;
+; 2.248 ; A_reg[2]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.772     ;
+; 2.248 ; B_reg[10] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.773     ;
+; 2.250 ; B_reg[10] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.771     ;
+; 2.251 ; B_reg[10] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.770     ;
+; 2.273 ; B_reg[12] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.748     ;
+; 2.275 ; B_reg[12] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.746     ;
+; 2.276 ; B_reg[12] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.745     ;
+; 2.314 ; A_reg[0]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.707     ;
+; 2.316 ; A_reg[0]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.705     ;
+; 2.317 ; A_reg[0]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.704     ;
+; 2.318 ; B_reg[11] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.703     ;
+; 2.318 ; B_reg[5]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.701     ;
+; 2.320 ; B_reg[11] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.701     ;
+; 2.320 ; B_reg[5]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.699     ;
+; 2.321 ; B_reg[11] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.700     ;
+; 2.321 ; B_reg[5]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.698     ;
+; 2.351 ; A_reg[9]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.671     ;
+; 2.353 ; A_reg[9]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.669     ;
+; 2.354 ; A_reg[9]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.668     ;
+; 2.371 ; A_reg[3]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.646     ;
+; 2.373 ; A_reg[3]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.644     ;
+; 2.374 ; A_reg[3]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.643     ;
+; 2.378 ; B_reg[7]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.640     ;
+; 2.380 ; B_reg[7]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.638     ;
+; 2.381 ; B_reg[7]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.637     ;
+; 2.385 ; A_reg[5]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.635     ;
+; 2.387 ; A_reg[5]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.633     ;
+; 2.388 ; A_reg[5]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.632     ;
+; 2.392 ; B_reg[2]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.630     ;
+; 2.394 ; B_reg[2]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.628     ;
+; 2.394 ; A_reg[4]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.624     ;
+; 2.395 ; B_reg[2]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.627     ;
+; 2.396 ; A_reg[4]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.622     ;
+; 2.397 ; A_reg[4]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.621     ;
+; 2.435 ; A_reg[13] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.584     ;
+; 2.436 ; B_reg[15] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.581     ;
+; 2.437 ; A_reg[13] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.582     ;
+; 2.438 ; B_reg[15] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.579     ;
+; 2.438 ; A_reg[13] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.581     ;
+; 2.439 ; B_reg[15] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.578     ;
+; 2.470 ; B_reg[9]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.547     ;
+; 2.470 ; B_reg[6]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.549     ;
+; 2.472 ; A_reg[12] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.550     ;
+; 2.472 ; B_reg[9]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.545     ;
+; 2.472 ; B_reg[6]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.547     ;
+; 2.473 ; B_reg[9]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.019     ; 20.544     ;
+; 2.473 ; B_reg[6]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.546     ;
+; 2.474 ; A_reg[12] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.548     ;
+; 2.475 ; A_reg[12] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.547     ;
+; 2.492 ; A_reg[6]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.527     ;
+; 2.494 ; A_reg[6]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.525     ;
+; 2.495 ; A_reg[7]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.523     ;
+; 2.495 ; A_reg[6]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.524     ;
+; 2.507 ; B_reg[1]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.515     ;
+; 2.509 ; A_reg[7]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.509     ;
+; 2.509 ; B_reg[1]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.513     ;
+; 2.510 ; B_reg[1]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.512     ;
+; 2.511 ; A_reg[7]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 20.507     ;
+; 2.514 ; A_reg[11] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.508     ;
+; 2.516 ; A_reg[11] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.506     ;
+; 2.517 ; A_reg[11] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.505     ;
+; 2.533 ; A_reg[10] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.489     ;
+; 2.535 ; A_reg[10] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.487     ;
+; 2.536 ; A_reg[10] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.486     ;
+; 2.571 ; B_reg[4]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.448     ;
+; 2.573 ; B_reg[4]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.446     ;
+; 2.574 ; B_reg[4]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.445     ;
+; 2.594 ; B_reg[8]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.020     ; 20.422     ;
+; 2.595 ; B_reg[14] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.426     ;
+; 2.597 ; B_reg[14] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.424     ;
+; 2.598 ; B_reg[13] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.423     ;
+; 2.598 ; B_reg[14] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.423     ;
+; 2.600 ; B_reg[13] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.421     ;
+; 2.601 ; B_reg[13] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 20.420     ;
+; 2.608 ; B_reg[8]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.020     ; 20.408     ;
+; 2.610 ; B_reg[8]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.020     ; 20.406     ;
+; 2.647 ; A_reg[1]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.373     ;
+; 2.661 ; A_reg[1]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.359     ;
+; 2.663 ; A_reg[1]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.357     ;
+; 2.664 ; B_reg[3]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.358     ;
+; 2.666 ; B_reg[3]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.356     ;
+; 2.667 ; A_reg[8]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.352     ;
+; 2.667 ; B_reg[3]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 20.355     ;
+; 2.669 ; A_reg[2]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.350     ;
+; 2.669 ; A_reg[8]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.350     ;
+; 2.670 ; A_reg[8]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.349     ;
+; 2.672 ; B_reg[10] ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 20.348     ;
+; 2.683 ; A_reg[2]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.336     ;
+; 2.685 ; A_reg[2]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.017     ; 20.334     ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'clk'                                                                                    ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node ; To Node         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; 0.941 ; B_reg[0]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.001     ; 1.206      ;
+; 1.122 ; B_reg[0]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.001     ; 1.387      ;
+; 1.184 ; B_reg[0]  ; Result[0]~reg0  ; clk          ; clk         ; 0.000        ; -0.001     ; 1.449      ;
+; 1.494 ; B_reg[0]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.001     ; 1.759      ;
+; 1.523 ; B_reg[2]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.785      ;
+; 1.526 ; B_reg[0]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.001     ; 1.791      ;
+; 1.643 ; B_reg[1]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.905      ;
+; 1.700 ; B_reg[1]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.962      ;
+; 1.751 ; B_reg[16] ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; -0.013     ; 2.004      ;
+; 1.814 ; A_reg[1]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.075      ;
+; 1.853 ; A_reg[3]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.009     ; 2.110      ;
+; 1.891 ; A_reg[0]  ; Result[0]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.152      ;
+; 1.899 ; A_reg[0]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.160      ;
+; 1.930 ; B_reg[2]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.192      ;
+; 2.081 ; B_reg[1]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.343      ;
+; 2.087 ; A_reg[2]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 2.347      ;
+; 2.125 ; A_reg[3]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.009     ; 2.382      ;
+; 2.178 ; A_reg[1]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.439      ;
+; 2.195 ; A_reg[1]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.456      ;
+; 2.204 ; B_reg[0]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; 0.001      ; 2.471      ;
+; 2.230 ; A_reg[2]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 2.490      ;
+; 2.306 ; A_reg[0]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.567      ;
+; 2.330 ; B_reg[1]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.592      ;
+; 2.426 ; B_reg[3]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.688      ;
+; 2.433 ; A_reg[1]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.694      ;
+; 2.472 ; A_reg[0]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.733      ;
+; 2.489 ; B_reg[2]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.751      ;
+; 2.495 ; A_reg[0]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.756      ;
+; 2.504 ; A_reg[0]  ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.010      ; 2.780      ;
+; 2.510 ; B_reg[0]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; 0.001      ; 2.777      ;
+; 2.516 ; B_reg[0]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; 0.001      ; 2.783      ;
+; 2.525 ; A_reg[16] ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; 0.020      ; 2.811      ;
+; 2.554 ; A_reg[16] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.036      ; 2.856      ;
+; 2.596 ; A_reg[5]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 2.858      ;
+; 2.628 ; A_reg[6]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 2.889      ;
+; 2.687 ; A_reg[16] ; Result[33]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 2.959      ;
+; 2.688 ; B_reg[1]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 2.952      ;
+; 2.693 ; B_reg[0]  ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; -0.002     ; 2.957      ;
+; 2.759 ; B_reg[3]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 3.021      ;
+; 2.774 ; A_reg[16] ; Result[32]~reg0 ; clk          ; clk         ; 0.000        ; 0.003      ; 3.043      ;
+; 2.776 ; B_reg[16] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.003      ; 3.045      ;
+; 2.838 ; A_reg[0]  ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; 0.003      ; 3.107      ;
+; 2.866 ; B_reg[17] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.003      ; 3.135      ;
+; 2.937 ; B_reg[16] ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; -0.004     ; 3.199      ;
+; 2.956 ; B_reg[2]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.220      ;
+; 2.976 ; A_reg[2]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 3.236      ;
+; 2.977 ; A_reg[5]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 3.239      ;
+; 2.994 ; B_reg[0]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.010     ; 3.250      ;
+; 3.081 ; A_reg[16] ; Result[34]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 3.353      ;
+; 3.095 ; A_reg[4]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.008     ; 3.353      ;
+; 3.107 ; B_reg[1]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.371      ;
+; 3.113 ; A_reg[5]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 3.363      ;
+; 3.147 ; A_reg[3]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.007     ; 3.406      ;
+; 3.167 ; A_reg[31] ; Result[47]~reg0 ; clk          ; clk         ; 0.000        ; 0.031      ; 3.464      ;
+; 3.189 ; B_reg[0]  ; Result[12]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 3.445      ;
+; 3.200 ; B_reg[2]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.464      ;
+; 3.200 ; B_reg[17] ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; -0.004     ; 3.462      ;
+; 3.221 ; A_reg[1]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.003     ; 3.484      ;
+; 3.224 ; B_reg[0]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 3.480      ;
+; 3.225 ; A_reg[8]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 3.475      ;
+; 3.252 ; A_reg[2]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 3.514      ;
+; 3.280 ; B_reg[16] ; Result[33]~reg0 ; clk          ; clk         ; 0.000        ; -0.027     ; 3.519      ;
+; 3.289 ; A_reg[4]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 3.549      ;
+; 3.307 ; B_reg[1]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.571      ;
+; 3.332 ; A_reg[0]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.003     ; 3.595      ;
+; 3.333 ; A_reg[5]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 3.595      ;
+; 3.334 ; A_reg[7]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.017     ; 3.583      ;
+; 3.358 ; A_reg[2]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 3.608      ;
+; 3.365 ; B_reg[2]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.629      ;
+; 3.367 ; B_reg[16] ; Result[32]~reg0 ; clk          ; clk         ; 0.000        ; -0.030     ; 3.603      ;
+; 3.406 ; B_reg[1]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.013     ; 3.659      ;
+; 3.409 ; A_reg[3]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.007     ; 3.668      ;
+; 3.436 ; A_reg[6]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.017     ; 3.685      ;
+; 3.466 ; B_reg[4]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.017     ; 3.715      ;
+; 3.475 ; A_reg[16] ; Result[35]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 3.747      ;
+; 3.476 ; B_reg[5]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 3.726      ;
+; 3.480 ; A_reg[9]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.013     ; 3.733      ;
+; 3.490 ; A_reg[8]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.017     ; 3.739      ;
+; 3.492 ; A_reg[2]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 3.754      ;
+; 3.504 ; B_reg[0]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.011     ; 3.759      ;
+; 3.504 ; A_reg[4]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 3.764      ;
+; 3.507 ; B_reg[3]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.014     ; 3.759      ;
+; 3.511 ; A_reg[16] ; Result[20]~reg0 ; clk          ; clk         ; 0.000        ; 0.020      ; 3.797      ;
+; 3.525 ; A_reg[5]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 3.776      ;
+; 3.537 ; B_reg[2]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.014     ; 3.789      ;
+; 3.543 ; A_reg[3]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.019     ; 3.790      ;
+; 3.548 ; A_reg[8]  ; Result[11]~reg0 ; clk          ; clk         ; 0.000        ; -0.016     ; 3.798      ;
+; 3.551 ; A_reg[0]  ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; -0.006     ; 3.811      ;
+; 3.551 ; B_reg[0]  ; Result[11]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 3.807      ;
+; 3.560 ; B_reg[2]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.013     ; 3.813      ;
+; 3.566 ; B_reg[6]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 3.816      ;
+; 3.586 ; B_reg[0]  ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.014      ; 3.866      ;
+; 3.598 ; A_reg[1]  ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.010      ; 3.874      ;
+; 3.604 ; A_reg[4]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 3.864      ;
+; 3.606 ; B_reg[6]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.017     ; 3.855      ;
+; 3.621 ; B_reg[0]  ; Result[20]~reg0 ; clk          ; clk         ; 0.000        ; -0.002     ; 3.885      ;
+; 3.626 ; B_reg[1]  ; Result[12]~reg0 ; clk          ; clk         ; 0.000        ; -0.013     ; 3.879      ;
+; 3.632 ; A_reg[0]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 3.883      ;
+; 3.633 ; B_reg[3]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 3.897      ;
+; 3.633 ; B_reg[1]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.014     ; 3.885      ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'clk'                                                      ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target    ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[26] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[26] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[27] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[27] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[28] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[28] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[29] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[29] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[2]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[2]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[30] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[30] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[31] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[31] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[3]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[3]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[4]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[4]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[5]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[5]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[6]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[6]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[7]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[7]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[8]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[8]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[9]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[9]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[25] ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; A[*]      ; clk        ; 4.741 ; 4.741 ; Rise       ; clk             ;
+;  A[0]     ; clk        ; 0.342 ; 0.342 ; Rise       ; clk             ;
+;  A[1]     ; clk        ; 4.089 ; 4.089 ; Rise       ; clk             ;
+;  A[2]     ; clk        ; 4.279 ; 4.279 ; Rise       ; clk             ;
+;  A[3]     ; clk        ; 3.927 ; 3.927 ; Rise       ; clk             ;
+;  A[4]     ; clk        ; 3.961 ; 3.961 ; Rise       ; clk             ;
+;  A[5]     ; clk        ; 4.078 ; 4.078 ; Rise       ; clk             ;
+;  A[6]     ; clk        ; 4.114 ; 4.114 ; Rise       ; clk             ;
+;  A[7]     ; clk        ; 4.230 ; 4.230 ; Rise       ; clk             ;
+;  A[8]     ; clk        ; 4.083 ; 4.083 ; Rise       ; clk             ;
+;  A[9]     ; clk        ; 3.946 ; 3.946 ; Rise       ; clk             ;
+;  A[10]    ; clk        ; 4.710 ; 4.710 ; Rise       ; clk             ;
+;  A[11]    ; clk        ; 4.364 ; 4.364 ; Rise       ; clk             ;
+;  A[12]    ; clk        ; 4.151 ; 4.151 ; Rise       ; clk             ;
+;  A[13]    ; clk        ; 4.150 ; 4.150 ; Rise       ; clk             ;
+;  A[14]    ; clk        ; 3.811 ; 3.811 ; Rise       ; clk             ;
+;  A[15]    ; clk        ; 4.175 ; 4.175 ; Rise       ; clk             ;
+;  A[16]    ; clk        ; 3.822 ; 3.822 ; Rise       ; clk             ;
+;  A[17]    ; clk        ; 4.484 ; 4.484 ; Rise       ; clk             ;
+;  A[18]    ; clk        ; 3.787 ; 3.787 ; Rise       ; clk             ;
+;  A[19]    ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  A[20]    ; clk        ; 3.700 ; 3.700 ; Rise       ; clk             ;
+;  A[21]    ; clk        ; 3.759 ; 3.759 ; Rise       ; clk             ;
+;  A[22]    ; clk        ; 4.247 ; 4.247 ; Rise       ; clk             ;
+;  A[23]    ; clk        ; 4.288 ; 4.288 ; Rise       ; clk             ;
+;  A[24]    ; clk        ; 4.741 ; 4.741 ; Rise       ; clk             ;
+;  A[25]    ; clk        ; 3.676 ; 3.676 ; Rise       ; clk             ;
+;  A[26]    ; clk        ; 4.231 ; 4.231 ; Rise       ; clk             ;
+;  A[27]    ; clk        ; 3.873 ; 3.873 ; Rise       ; clk             ;
+;  A[28]    ; clk        ; 4.120 ; 4.120 ; Rise       ; clk             ;
+;  A[29]    ; clk        ; 3.766 ; 3.766 ; Rise       ; clk             ;
+;  A[30]    ; clk        ; 3.961 ; 3.961 ; Rise       ; clk             ;
+;  A[31]    ; clk        ; 3.778 ; 3.778 ; Rise       ; clk             ;
+; B[*]      ; clk        ; 4.492 ; 4.492 ; Rise       ; clk             ;
+;  B[0]     ; clk        ; 0.097 ; 0.097 ; Rise       ; clk             ;
+;  B[1]     ; clk        ; 3.963 ; 3.963 ; Rise       ; clk             ;
+;  B[2]     ; clk        ; 4.145 ; 4.145 ; Rise       ; clk             ;
+;  B[3]     ; clk        ; 3.763 ; 3.763 ; Rise       ; clk             ;
+;  B[4]     ; clk        ; 4.048 ; 4.048 ; Rise       ; clk             ;
+;  B[5]     ; clk        ; 4.273 ; 4.273 ; Rise       ; clk             ;
+;  B[6]     ; clk        ; 4.148 ; 4.148 ; Rise       ; clk             ;
+;  B[7]     ; clk        ; 4.155 ; 4.155 ; Rise       ; clk             ;
+;  B[8]     ; clk        ; 4.054 ; 4.054 ; Rise       ; clk             ;
+;  B[9]     ; clk        ; 4.144 ; 4.144 ; Rise       ; clk             ;
+;  B[10]    ; clk        ; 4.065 ; 4.065 ; Rise       ; clk             ;
+;  B[11]    ; clk        ; 4.129 ; 4.129 ; Rise       ; clk             ;
+;  B[12]    ; clk        ; 4.204 ; 4.204 ; Rise       ; clk             ;
+;  B[13]    ; clk        ; 4.094 ; 4.094 ; Rise       ; clk             ;
+;  B[14]    ; clk        ; 4.317 ; 4.317 ; Rise       ; clk             ;
+;  B[15]    ; clk        ; 3.950 ; 3.950 ; Rise       ; clk             ;
+;  B[16]    ; clk        ; 4.223 ; 4.223 ; Rise       ; clk             ;
+;  B[17]    ; clk        ; 4.172 ; 4.172 ; Rise       ; clk             ;
+;  B[18]    ; clk        ; 4.157 ; 4.157 ; Rise       ; clk             ;
+;  B[19]    ; clk        ; 3.783 ; 3.783 ; Rise       ; clk             ;
+;  B[20]    ; clk        ; 4.492 ; 4.492 ; Rise       ; clk             ;
+;  B[21]    ; clk        ; 4.138 ; 4.138 ; Rise       ; clk             ;
+;  B[22]    ; clk        ; 4.095 ; 4.095 ; Rise       ; clk             ;
+;  B[23]    ; clk        ; 4.046 ; 4.046 ; Rise       ; clk             ;
+;  B[24]    ; clk        ; 3.888 ; 3.888 ; Rise       ; clk             ;
+;  B[25]    ; clk        ; 4.198 ; 4.198 ; Rise       ; clk             ;
+;  B[26]    ; clk        ; 3.809 ; 3.809 ; Rise       ; clk             ;
+;  B[27]    ; clk        ; 4.210 ; 4.210 ; Rise       ; clk             ;
+;  B[28]    ; clk        ; 4.077 ; 4.077 ; Rise       ; clk             ;
+;  B[29]    ; clk        ; 3.754 ; 3.754 ; Rise       ; clk             ;
+;  B[30]    ; clk        ; 3.789 ; 3.789 ; Rise       ; clk             ;
+;  B[31]    ; clk        ; 3.974 ; 3.974 ; Rise       ; clk             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; A[*]      ; clk        ; -0.112 ; -0.112 ; Rise       ; clk             ;
+;  A[0]     ; clk        ; -0.112 ; -0.112 ; Rise       ; clk             ;
+;  A[1]     ; clk        ; -3.859 ; -3.859 ; Rise       ; clk             ;
+;  A[2]     ; clk        ; -4.049 ; -4.049 ; Rise       ; clk             ;
+;  A[3]     ; clk        ; -3.697 ; -3.697 ; Rise       ; clk             ;
+;  A[4]     ; clk        ; -3.731 ; -3.731 ; Rise       ; clk             ;
+;  A[5]     ; clk        ; -3.848 ; -3.848 ; Rise       ; clk             ;
+;  A[6]     ; clk        ; -3.884 ; -3.884 ; Rise       ; clk             ;
+;  A[7]     ; clk        ; -4.000 ; -4.000 ; Rise       ; clk             ;
+;  A[8]     ; clk        ; -3.853 ; -3.853 ; Rise       ; clk             ;
+;  A[9]     ; clk        ; -3.716 ; -3.716 ; Rise       ; clk             ;
+;  A[10]    ; clk        ; -4.480 ; -4.480 ; Rise       ; clk             ;
+;  A[11]    ; clk        ; -4.134 ; -4.134 ; Rise       ; clk             ;
+;  A[12]    ; clk        ; -3.921 ; -3.921 ; Rise       ; clk             ;
+;  A[13]    ; clk        ; -3.920 ; -3.920 ; Rise       ; clk             ;
+;  A[14]    ; clk        ; -3.581 ; -3.581 ; Rise       ; clk             ;
+;  A[15]    ; clk        ; -3.945 ; -3.945 ; Rise       ; clk             ;
+;  A[16]    ; clk        ; -3.592 ; -3.592 ; Rise       ; clk             ;
+;  A[17]    ; clk        ; -4.254 ; -4.254 ; Rise       ; clk             ;
+;  A[18]    ; clk        ; -3.557 ; -3.557 ; Rise       ; clk             ;
+;  A[19]    ; clk        ; -3.965 ; -3.965 ; Rise       ; clk             ;
+;  A[20]    ; clk        ; -3.470 ; -3.470 ; Rise       ; clk             ;
+;  A[21]    ; clk        ; -3.529 ; -3.529 ; Rise       ; clk             ;
+;  A[22]    ; clk        ; -4.017 ; -4.017 ; Rise       ; clk             ;
+;  A[23]    ; clk        ; -4.058 ; -4.058 ; Rise       ; clk             ;
+;  A[24]    ; clk        ; -4.511 ; -4.511 ; Rise       ; clk             ;
+;  A[25]    ; clk        ; -3.446 ; -3.446 ; Rise       ; clk             ;
+;  A[26]    ; clk        ; -4.001 ; -4.001 ; Rise       ; clk             ;
+;  A[27]    ; clk        ; -3.643 ; -3.643 ; Rise       ; clk             ;
+;  A[28]    ; clk        ; -3.890 ; -3.890 ; Rise       ; clk             ;
+;  A[29]    ; clk        ; -3.536 ; -3.536 ; Rise       ; clk             ;
+;  A[30]    ; clk        ; -3.731 ; -3.731 ; Rise       ; clk             ;
+;  A[31]    ; clk        ; -3.548 ; -3.548 ; Rise       ; clk             ;
+; B[*]      ; clk        ; 0.133  ; 0.133  ; Rise       ; clk             ;
+;  B[0]     ; clk        ; 0.133  ; 0.133  ; Rise       ; clk             ;
+;  B[1]     ; clk        ; -3.733 ; -3.733 ; Rise       ; clk             ;
+;  B[2]     ; clk        ; -3.915 ; -3.915 ; Rise       ; clk             ;
+;  B[3]     ; clk        ; -3.533 ; -3.533 ; Rise       ; clk             ;
+;  B[4]     ; clk        ; -3.818 ; -3.818 ; Rise       ; clk             ;
+;  B[5]     ; clk        ; -4.043 ; -4.043 ; Rise       ; clk             ;
+;  B[6]     ; clk        ; -3.918 ; -3.918 ; Rise       ; clk             ;
+;  B[7]     ; clk        ; -3.925 ; -3.925 ; Rise       ; clk             ;
+;  B[8]     ; clk        ; -3.824 ; -3.824 ; Rise       ; clk             ;
+;  B[9]     ; clk        ; -3.914 ; -3.914 ; Rise       ; clk             ;
+;  B[10]    ; clk        ; -3.835 ; -3.835 ; Rise       ; clk             ;
+;  B[11]    ; clk        ; -3.899 ; -3.899 ; Rise       ; clk             ;
+;  B[12]    ; clk        ; -3.974 ; -3.974 ; Rise       ; clk             ;
+;  B[13]    ; clk        ; -3.864 ; -3.864 ; Rise       ; clk             ;
+;  B[14]    ; clk        ; -4.087 ; -4.087 ; Rise       ; clk             ;
+;  B[15]    ; clk        ; -3.720 ; -3.720 ; Rise       ; clk             ;
+;  B[16]    ; clk        ; -3.993 ; -3.993 ; Rise       ; clk             ;
+;  B[17]    ; clk        ; -3.942 ; -3.942 ; Rise       ; clk             ;
+;  B[18]    ; clk        ; -3.927 ; -3.927 ; Rise       ; clk             ;
+;  B[19]    ; clk        ; -3.553 ; -3.553 ; Rise       ; clk             ;
+;  B[20]    ; clk        ; -4.262 ; -4.262 ; Rise       ; clk             ;
+;  B[21]    ; clk        ; -3.908 ; -3.908 ; Rise       ; clk             ;
+;  B[22]    ; clk        ; -3.865 ; -3.865 ; Rise       ; clk             ;
+;  B[23]    ; clk        ; -3.816 ; -3.816 ; Rise       ; clk             ;
+;  B[24]    ; clk        ; -3.658 ; -3.658 ; Rise       ; clk             ;
+;  B[25]    ; clk        ; -3.968 ; -3.968 ; Rise       ; clk             ;
+;  B[26]    ; clk        ; -3.579 ; -3.579 ; Rise       ; clk             ;
+;  B[27]    ; clk        ; -3.980 ; -3.980 ; Rise       ; clk             ;
+;  B[28]    ; clk        ; -3.847 ; -3.847 ; Rise       ; clk             ;
+;  B[29]    ; clk        ; -3.524 ; -3.524 ; Rise       ; clk             ;
+;  B[30]    ; clk        ; -3.559 ; -3.559 ; Rise       ; clk             ;
+;  B[31]    ; clk        ; -3.744 ; -3.744 ; Rise       ; clk             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 8.028 ; 8.028 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 7.547 ; 7.547 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 7.302 ; 7.302 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 7.988 ; 7.988 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 7.439 ; 7.439 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 7.255 ; 7.255 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 7.548 ; 7.548 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 7.829 ; 7.829 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 7.947 ; 7.947 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 7.168 ; 7.168 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 7.193 ; 7.193 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 6.733 ; 6.733 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 7.241 ; 7.241 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 7.524 ; 7.524 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 7.196 ; 7.196 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 7.627 ; 7.627 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 7.227 ; 7.227 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 7.426 ; 7.426 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 7.601 ; 7.601 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 7.889 ; 7.889 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 7.948 ; 7.948 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 7.620 ; 7.620 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 7.322 ; 7.322 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 7.309 ; 7.309 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 7.826 ; 7.826 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 7.509 ; 7.509 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 7.452 ; 7.452 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 7.460 ; 7.460 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 7.483 ; 7.483 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 7.225 ; 7.225 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 7.083 ; 7.083 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 7.525 ; 7.525 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 7.295 ; 7.295 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 8.028 ; 8.028 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 7.324 ; 7.324 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 7.517 ; 7.517 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 7.766 ; 7.766 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 7.520 ; 7.520 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 7.258 ; 7.258 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 7.765 ; 7.765 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 7.427 ; 7.427 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 6.962 ; 6.962 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 7.282 ; 7.282 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 7.544 ; 7.544 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 6.782 ; 6.782 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 7.917 ; 7.917 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 7.448 ; 7.448 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 7.597 ; 7.597 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 7.463 ; 7.463 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 6.754 ; 6.754 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 7.518 ; 7.518 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 7.254 ; 7.254 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 7.704 ; 7.704 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 7.685 ; 7.685 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 7.920 ; 7.920 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 7.682 ; 7.682 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 7.462 ; 7.462 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 7.929 ; 7.929 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 7.503 ; 7.503 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 7.407 ; 7.407 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 7.526 ; 7.526 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 7.423 ; 7.423 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 7.352 ; 7.352 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 6.733 ; 6.733 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 7.547 ; 7.547 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 7.302 ; 7.302 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 7.988 ; 7.988 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 7.439 ; 7.439 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 7.255 ; 7.255 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 7.548 ; 7.548 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 7.829 ; 7.829 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 7.947 ; 7.947 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 7.168 ; 7.168 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 7.193 ; 7.193 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 6.733 ; 6.733 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 7.241 ; 7.241 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 7.524 ; 7.524 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 7.196 ; 7.196 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 7.627 ; 7.627 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 7.227 ; 7.227 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 7.426 ; 7.426 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 7.601 ; 7.601 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 7.889 ; 7.889 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 7.948 ; 7.948 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 7.620 ; 7.620 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 7.322 ; 7.322 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 7.309 ; 7.309 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 7.826 ; 7.826 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 7.509 ; 7.509 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 7.452 ; 7.452 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 7.460 ; 7.460 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 7.483 ; 7.483 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 7.225 ; 7.225 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 7.083 ; 7.083 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 7.525 ; 7.525 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 7.295 ; 7.295 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 8.028 ; 8.028 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 7.324 ; 7.324 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 7.517 ; 7.517 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 7.766 ; 7.766 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 7.520 ; 7.520 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 7.258 ; 7.258 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 7.765 ; 7.765 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 7.427 ; 7.427 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 6.962 ; 6.962 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 7.282 ; 7.282 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 7.544 ; 7.544 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 6.782 ; 6.782 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 7.917 ; 7.917 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 7.448 ; 7.448 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 7.597 ; 7.597 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 7.463 ; 7.463 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 6.754 ; 6.754 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 7.518 ; 7.518 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 7.254 ; 7.254 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 7.704 ; 7.704 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 7.685 ; 7.685 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 7.920 ; 7.920 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 7.682 ; 7.682 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 7.462 ; 7.462 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 7.929 ; 7.929 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 7.503 ; 7.503 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 7.407 ; 7.407 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 7.526 ; 7.526 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 7.423 ; 7.423 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 7.352 ; 7.352 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------+
+; Fast Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; clk   ; 13.856 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; clk   ; 0.427 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; clk   ; 10.500 ; 0.000                 ;
++-------+--------+-----------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'clk'                                                                                    ;
++--------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node ; To Node         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; 13.856 ; A_reg[7]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.162      ;
+; 13.858 ; A_reg[7]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.160      ;
+; 13.859 ; A_reg[7]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.159      ;
+; 13.937 ; A_reg[2]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.082      ;
+; 13.939 ; A_reg[2]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.080      ;
+; 13.940 ; A_reg[2]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.079      ;
+; 13.975 ; B_reg[8]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.041      ;
+; 13.977 ; B_reg[8]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.039      ;
+; 13.978 ; B_reg[8]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.038      ;
+; 13.982 ; B_reg[5]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.036      ;
+; 13.984 ; B_reg[5]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.034      ;
+; 13.985 ; B_reg[5]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 9.033      ;
+; 13.988 ; B_reg[10] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.031      ;
+; 13.990 ; A_reg[5]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.029      ;
+; 13.990 ; B_reg[10] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.029      ;
+; 13.991 ; B_reg[10] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.028      ;
+; 13.991 ; A_reg[9]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 9.030      ;
+; 13.991 ; A_reg[1]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.028      ;
+; 13.992 ; A_reg[5]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.027      ;
+; 13.993 ; A_reg[5]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.026      ;
+; 13.993 ; A_reg[9]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 9.028      ;
+; 13.993 ; A_reg[1]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.026      ;
+; 13.994 ; A_reg[9]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 9.027      ;
+; 13.994 ; A_reg[1]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.025      ;
+; 14.000 ; A_reg[4]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.017      ;
+; 14.001 ; A_reg[3]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.015      ;
+; 14.002 ; A_reg[4]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.015      ;
+; 14.003 ; A_reg[4]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.014      ;
+; 14.003 ; A_reg[3]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.013      ;
+; 14.004 ; A_reg[3]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 9.012      ;
+; 14.009 ; A_reg[13] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.008      ;
+; 14.011 ; A_reg[13] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.006      ;
+; 14.012 ; A_reg[13] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 9.005      ;
+; 14.014 ; B_reg[12] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.005      ;
+; 14.016 ; B_reg[12] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.003      ;
+; 14.017 ; B_reg[12] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.002      ;
+; 14.018 ; A_reg[0]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 9.001      ;
+; 14.020 ; A_reg[0]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.999      ;
+; 14.021 ; A_reg[0]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.998      ;
+; 14.026 ; B_reg[2]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.995      ;
+; 14.028 ; B_reg[2]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.993      ;
+; 14.029 ; B_reg[2]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.992      ;
+; 14.034 ; B_reg[11] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.985      ;
+; 14.036 ; B_reg[11] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.983      ;
+; 14.036 ; B_reg[7]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 8.981      ;
+; 14.037 ; B_reg[11] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.982      ;
+; 14.038 ; B_reg[7]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 8.979      ;
+; 14.039 ; B_reg[7]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.015     ; 8.978      ;
+; 14.041 ; B_reg[15] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 8.973      ;
+; 14.042 ; A_reg[7]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.976      ;
+; 14.043 ; B_reg[15] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 8.971      ;
+; 14.044 ; B_reg[15] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.018     ; 8.970      ;
+; 14.052 ; A_reg[12] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.969      ;
+; 14.052 ; B_reg[1]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.969      ;
+; 14.054 ; A_reg[12] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.967      ;
+; 14.054 ; B_reg[1]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.967      ;
+; 14.055 ; A_reg[12] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.966      ;
+; 14.055 ; B_reg[1]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.966      ;
+; 14.055 ; B_reg[6]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.963      ;
+; 14.057 ; B_reg[6]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.961      ;
+; 14.058 ; B_reg[6]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.960      ;
+; 14.061 ; A_reg[7]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.957      ;
+; 14.064 ; A_reg[7]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.954      ;
+; 14.069 ; A_reg[6]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.949      ;
+; 14.071 ; A_reg[6]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.947      ;
+; 14.072 ; A_reg[6]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.946      ;
+; 14.074 ; A_reg[11] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.947      ;
+; 14.076 ; A_reg[11] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.945      ;
+; 14.077 ; A_reg[11] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.944      ;
+; 14.081 ; A_reg[10] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.940      ;
+; 14.083 ; A_reg[10] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.938      ;
+; 14.084 ; A_reg[10] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.937      ;
+; 14.090 ; B_reg[9]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 8.926      ;
+; 14.092 ; B_reg[9]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 8.924      ;
+; 14.093 ; B_reg[9]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 8.923      ;
+; 14.100 ; B_reg[4]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.918      ;
+; 14.102 ; B_reg[4]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.916      ;
+; 14.103 ; B_reg[4]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.915      ;
+; 14.105 ; B_reg[14] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.914      ;
+; 14.107 ; B_reg[14] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.912      ;
+; 14.108 ; B_reg[14] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.911      ;
+; 14.123 ; A_reg[2]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.896      ;
+; 14.139 ; A_reg[8]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.879      ;
+; 14.139 ; B_reg[3]  ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.882      ;
+; 14.141 ; A_reg[8]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.877      ;
+; 14.141 ; B_reg[3]  ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.880      ;
+; 14.142 ; A_reg[8]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.876      ;
+; 14.142 ; A_reg[2]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.877      ;
+; 14.142 ; B_reg[3]  ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.879      ;
+; 14.145 ; A_reg[2]  ; Result[58]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.874      ;
+; 14.148 ; B_reg[13] ; Result[61]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.871      ;
+; 14.150 ; B_reg[13] ; Result[62]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.869      ;
+; 14.151 ; B_reg[13] ; Result[63]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.868      ;
+; 14.161 ; B_reg[8]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 8.855      ;
+; 14.168 ; B_reg[5]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.014     ; 8.850      ;
+; 14.174 ; B_reg[10] ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.845      ;
+; 14.176 ; A_reg[5]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.843      ;
+; 14.177 ; A_reg[9]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.011     ; 8.844      ;
+; 14.177 ; A_reg[1]  ; Result[60]~reg0 ; clk          ; clk         ; 23.000       ; -0.013     ; 8.842      ;
+; 14.180 ; B_reg[8]  ; Result[59]~reg0 ; clk          ; clk         ; 23.000       ; -0.016     ; 8.836      ;
++--------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'clk'                                                                                    ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node ; To Node         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+; 0.427 ; B_reg[0]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 0.577      ;
+; 0.514 ; B_reg[0]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 0.664      ;
+; 0.561 ; B_reg[0]  ; Result[0]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 0.711      ;
+; 0.657 ; B_reg[0]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 0.807      ;
+; 0.675 ; B_reg[2]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 0.823      ;
+; 0.683 ; B_reg[0]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 0.833      ;
+; 0.763 ; B_reg[1]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 0.911      ;
+; 0.769 ; B_reg[1]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 0.917      ;
+; 0.806 ; B_reg[16] ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; -0.013     ; 0.945      ;
+; 0.831 ; A_reg[1]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 0.977      ;
+; 0.835 ; A_reg[3]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.009     ; 0.978      ;
+; 0.846 ; B_reg[2]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 0.994      ;
+; 0.868 ; A_reg[0]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.014      ;
+; 0.884 ; A_reg[0]  ; Result[0]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.030      ;
+; 0.928 ; A_reg[2]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.074      ;
+; 0.938 ; B_reg[1]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.086      ;
+; 0.949 ; A_reg[3]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.009     ; 1.092      ;
+; 0.954 ; B_reg[0]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; 0.000      ; 1.106      ;
+; 0.974 ; A_reg[1]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.120      ;
+; 0.984 ; A_reg[2]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.130      ;
+; 1.006 ; A_reg[1]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.152      ;
+; 1.039 ; A_reg[0]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.185      ;
+; 1.041 ; B_reg[1]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.189      ;
+; 1.071 ; B_reg[3]  ; Result[3]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.219      ;
+; 1.097 ; B_reg[0]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; 0.000      ; 1.249      ;
+; 1.108 ; A_reg[0]  ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.009      ; 1.269      ;
+; 1.108 ; B_reg[2]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.256      ;
+; 1.119 ; B_reg[0]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; 0.000      ; 1.271      ;
+; 1.121 ; A_reg[0]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.267      ;
+; 1.126 ; A_reg[16] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.030      ; 1.308      ;
+; 1.139 ; A_reg[1]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.285      ;
+; 1.151 ; A_reg[0]  ; Result[1]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.297      ;
+; 1.154 ; A_reg[5]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.302      ;
+; 1.159 ; A_reg[6]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.005     ; 1.306      ;
+; 1.160 ; A_reg[16] ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; 0.015      ; 1.327      ;
+; 1.168 ; B_reg[1]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.318      ;
+; 1.169 ; A_reg[16] ; Result[33]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 1.327      ;
+; 1.215 ; B_reg[3]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.363      ;
+; 1.233 ; B_reg[0]  ; Result[16]~reg0 ; clk          ; clk         ; 0.000        ; -0.002     ; 1.383      ;
+; 1.234 ; A_reg[16] ; Result[32]~reg0 ; clk          ; clk         ; 0.000        ; 0.001      ; 1.387      ;
+; 1.243 ; B_reg[16] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.002      ; 1.397      ;
+; 1.279 ; A_reg[0]  ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; 0.003      ; 1.434      ;
+; 1.281 ; B_reg[17] ; Result[18]~reg0 ; clk          ; clk         ; 0.000        ; 0.002      ; 1.435      ;
+; 1.286 ; B_reg[2]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.436      ;
+; 1.313 ; B_reg[0]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.010     ; 1.455      ;
+; 1.322 ; A_reg[5]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.470      ;
+; 1.331 ; A_reg[16] ; Result[34]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 1.489      ;
+; 1.378 ; B_reg[1]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.528      ;
+; 1.380 ; A_reg[2]  ; Result[2]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.526      ;
+; 1.385 ; A_reg[5]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.522      ;
+; 1.389 ; A_reg[3]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.007     ; 1.534      ;
+; 1.403 ; B_reg[0]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 1.545      ;
+; 1.405 ; A_reg[4]  ; Result[4]~reg0  ; clk          ; clk         ; 0.000        ; -0.008     ; 1.549      ;
+; 1.406 ; B_reg[2]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.556      ;
+; 1.411 ; A_reg[31] ; Result[47]~reg0 ; clk          ; clk         ; 0.000        ; 0.028      ; 1.591      ;
+; 1.414 ; B_reg[16] ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; -0.004     ; 1.562      ;
+; 1.424 ; A_reg[2]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.572      ;
+; 1.429 ; B_reg[0]  ; Result[12]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 1.571      ;
+; 1.446 ; A_reg[1]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.594      ;
+; 1.452 ; B_reg[17] ; Result[17]~reg0 ; clk          ; clk         ; 0.000        ; -0.004     ; 1.600      ;
+; 1.452 ; A_reg[8]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.589      ;
+; 1.455 ; A_reg[4]  ; Result[7]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.601      ;
+; 1.479 ; A_reg[0]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.627      ;
+; 1.483 ; A_reg[5]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.631      ;
+; 1.484 ; B_reg[1]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.634      ;
+; 1.484 ; A_reg[2]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.621      ;
+; 1.487 ; B_reg[16] ; Result[33]~reg0 ; clk          ; clk         ; 0.000        ; -0.022     ; 1.617      ;
+; 1.490 ; A_reg[7]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.626      ;
+; 1.495 ; A_reg[16] ; Result[35]~reg0 ; clk          ; clk         ; 0.000        ; 0.006      ; 1.653      ;
+; 1.497 ; B_reg[2]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.647      ;
+; 1.502 ; B_reg[1]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.012     ; 1.642      ;
+; 1.527 ; A_reg[6]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.663      ;
+; 1.529 ; A_reg[3]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.007     ; 1.674      ;
+; 1.531 ; B_reg[4]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.667      ;
+; 1.539 ; B_reg[3]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.013     ; 1.678      ;
+; 1.552 ; B_reg[16] ; Result[32]~reg0 ; clk          ; clk         ; 0.000        ; -0.027     ; 1.677      ;
+; 1.554 ; A_reg[9]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.012     ; 1.694      ;
+; 1.556 ; A_reg[16] ; Result[20]~reg0 ; clk          ; clk         ; 0.000        ; 0.015      ; 1.723      ;
+; 1.562 ; B_reg[5]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.699      ;
+; 1.566 ; A_reg[4]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.712      ;
+; 1.567 ; B_reg[0]  ; Result[11]~reg0 ; clk          ; clk         ; 0.000        ; -0.010     ; 1.709      ;
+; 1.567 ; B_reg[6]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.704      ;
+; 1.571 ; B_reg[2]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.012     ; 1.711      ;
+; 1.571 ; A_reg[5]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.014     ; 1.709      ;
+; 1.576 ; A_reg[2]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.004     ; 1.724      ;
+; 1.577 ; B_reg[0]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.011     ; 1.718      ;
+; 1.579 ; B_reg[2]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.013     ; 1.718      ;
+; 1.580 ; A_reg[3]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.018     ; 1.714      ;
+; 1.580 ; A_reg[8]  ; Result[11]~reg0 ; clk          ; clk         ; 0.000        ; -0.015     ; 1.717      ;
+; 1.582 ; A_reg[8]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.718      ;
+; 1.599 ; A_reg[6]  ; Result[10]~reg0 ; clk          ; clk         ; 0.000        ; -0.015     ; 1.736      ;
+; 1.600 ; A_reg[11] ; Result[13]~reg0 ; clk          ; clk         ; 0.000        ; -0.012     ; 1.740      ;
+; 1.602 ; A_reg[4]  ; Result[5]~reg0  ; clk          ; clk         ; 0.000        ; -0.006     ; 1.748      ;
+; 1.605 ; B_reg[3]  ; Result[6]~reg0  ; clk          ; clk         ; 0.000        ; -0.002     ; 1.755      ;
+; 1.605 ; A_reg[4]  ; Result[9]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.741      ;
+; 1.610 ; B_reg[6]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.016     ; 1.746      ;
+; 1.612 ; B_reg[1]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.013     ; 1.751      ;
+; 1.614 ; A_reg[0]  ; Result[8]~reg0  ; clk          ; clk         ; 0.000        ; -0.015     ; 1.751      ;
+; 1.619 ; B_reg[1]  ; Result[11]~reg0 ; clk          ; clk         ; 0.000        ; -0.012     ; 1.759      ;
+; 1.623 ; B_reg[1]  ; Result[12]~reg0 ; clk          ; clk         ; 0.000        ; -0.012     ; 1.763      ;
++-------+-----------+-----------------+--------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'clk'                                                      ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target    ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[26] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[26] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[27] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[27] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[28] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[28] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[29] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[29] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[2]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[2]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[30] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[30] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[31] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[31] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[3]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[3]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[4]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[4]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[5]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[5]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[6]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[6]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[7]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[7]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[8]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[8]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; A_reg[9]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; A_reg[9]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[0]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[10] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[11] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[12] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[13] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[14] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[15] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[16] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[17] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[18] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[19] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[1]  ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[20] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[21] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[22] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[23] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[24] ;
+; 10.500 ; 11.500       ; 1.000          ; High Pulse Width ; clk   ; Rise       ; B_reg[25] ;
+; 10.500 ; 11.500       ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; B_reg[25] ;
++--------+--------------+----------------+------------------+-------+------------+-----------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; A[*]      ; clk        ; 2.580  ; 2.580  ; Rise       ; clk             ;
+;  A[0]     ; clk        ; -0.103 ; -0.103 ; Rise       ; clk             ;
+;  A[1]     ; clk        ; 2.246  ; 2.246  ; Rise       ; clk             ;
+;  A[2]     ; clk        ; 2.302  ; 2.302  ; Rise       ; clk             ;
+;  A[3]     ; clk        ; 2.149  ; 2.149  ; Rise       ; clk             ;
+;  A[4]     ; clk        ; 2.150  ; 2.150  ; Rise       ; clk             ;
+;  A[5]     ; clk        ; 2.214  ; 2.214  ; Rise       ; clk             ;
+;  A[6]     ; clk        ; 2.252  ; 2.252  ; Rise       ; clk             ;
+;  A[7]     ; clk        ; 2.266  ; 2.266  ; Rise       ; clk             ;
+;  A[8]     ; clk        ; 2.224  ; 2.224  ; Rise       ; clk             ;
+;  A[9]     ; clk        ; 2.152  ; 2.152  ; Rise       ; clk             ;
+;  A[10]    ; clk        ; 2.550  ; 2.550  ; Rise       ; clk             ;
+;  A[11]    ; clk        ; 2.367  ; 2.367  ; Rise       ; clk             ;
+;  A[12]    ; clk        ; 2.251  ; 2.251  ; Rise       ; clk             ;
+;  A[13]    ; clk        ; 2.272  ; 2.272  ; Rise       ; clk             ;
+;  A[14]    ; clk        ; 2.093  ; 2.093  ; Rise       ; clk             ;
+;  A[15]    ; clk        ; 2.247  ; 2.247  ; Rise       ; clk             ;
+;  A[16]    ; clk        ; 2.098  ; 2.098  ; Rise       ; clk             ;
+;  A[17]    ; clk        ; 2.520  ; 2.520  ; Rise       ; clk             ;
+;  A[18]    ; clk        ; 2.098  ; 2.098  ; Rise       ; clk             ;
+;  A[19]    ; clk        ; 2.303  ; 2.303  ; Rise       ; clk             ;
+;  A[20]    ; clk        ; 2.012  ; 2.012  ; Rise       ; clk             ;
+;  A[21]    ; clk        ; 2.068  ; 2.068  ; Rise       ; clk             ;
+;  A[22]    ; clk        ; 2.315  ; 2.315  ; Rise       ; clk             ;
+;  A[23]    ; clk        ; 2.285  ; 2.285  ; Rise       ; clk             ;
+;  A[24]    ; clk        ; 2.580  ; 2.580  ; Rise       ; clk             ;
+;  A[25]    ; clk        ; 2.001  ; 2.001  ; Rise       ; clk             ;
+;  A[26]    ; clk        ; 2.263  ; 2.263  ; Rise       ; clk             ;
+;  A[27]    ; clk        ; 2.086  ; 2.086  ; Rise       ; clk             ;
+;  A[28]    ; clk        ; 2.266  ; 2.266  ; Rise       ; clk             ;
+;  A[29]    ; clk        ; 2.015  ; 2.015  ; Rise       ; clk             ;
+;  A[30]    ; clk        ; 2.139  ; 2.139  ; Rise       ; clk             ;
+;  A[31]    ; clk        ; 2.075  ; 2.075  ; Rise       ; clk             ;
+; B[*]      ; clk        ; 2.435  ; 2.435  ; Rise       ; clk             ;
+;  B[0]     ; clk        ; -0.218 ; -0.218 ; Rise       ; clk             ;
+;  B[1]     ; clk        ; 2.141  ; 2.141  ; Rise       ; clk             ;
+;  B[2]     ; clk        ; 2.264  ; 2.264  ; Rise       ; clk             ;
+;  B[3]     ; clk        ; 2.095  ; 2.095  ; Rise       ; clk             ;
+;  B[4]     ; clk        ; 2.201  ; 2.201  ; Rise       ; clk             ;
+;  B[5]     ; clk        ; 2.296  ; 2.296  ; Rise       ; clk             ;
+;  B[6]     ; clk        ; 2.278  ; 2.278  ; Rise       ; clk             ;
+;  B[7]     ; clk        ; 2.235  ; 2.235  ; Rise       ; clk             ;
+;  B[8]     ; clk        ; 2.199  ; 2.199  ; Rise       ; clk             ;
+;  B[9]     ; clk        ; 2.231  ; 2.231  ; Rise       ; clk             ;
+;  B[10]    ; clk        ; 2.221  ; 2.221  ; Rise       ; clk             ;
+;  B[11]    ; clk        ; 2.263  ; 2.263  ; Rise       ; clk             ;
+;  B[12]    ; clk        ; 2.293  ; 2.293  ; Rise       ; clk             ;
+;  B[13]    ; clk        ; 2.218  ; 2.218  ; Rise       ; clk             ;
+;  B[14]    ; clk        ; 2.323  ; 2.323  ; Rise       ; clk             ;
+;  B[15]    ; clk        ; 2.149  ; 2.149  ; Rise       ; clk             ;
+;  B[16]    ; clk        ; 2.305  ; 2.305  ; Rise       ; clk             ;
+;  B[17]    ; clk        ; 2.270  ; 2.270  ; Rise       ; clk             ;
+;  B[18]    ; clk        ; 2.258  ; 2.258  ; Rise       ; clk             ;
+;  B[19]    ; clk        ; 2.081  ; 2.081  ; Rise       ; clk             ;
+;  B[20]    ; clk        ; 2.435  ; 2.435  ; Rise       ; clk             ;
+;  B[21]    ; clk        ; 2.236  ; 2.236  ; Rise       ; clk             ;
+;  B[22]    ; clk        ; 2.220  ; 2.220  ; Rise       ; clk             ;
+;  B[23]    ; clk        ; 2.190  ; 2.190  ; Rise       ; clk             ;
+;  B[24]    ; clk        ; 2.091  ; 2.091  ; Rise       ; clk             ;
+;  B[25]    ; clk        ; 2.294  ; 2.294  ; Rise       ; clk             ;
+;  B[26]    ; clk        ; 2.096  ; 2.096  ; Rise       ; clk             ;
+;  B[27]    ; clk        ; 2.305  ; 2.305  ; Rise       ; clk             ;
+;  B[28]    ; clk        ; 2.225  ; 2.225  ; Rise       ; clk             ;
+;  B[29]    ; clk        ; 2.039  ; 2.039  ; Rise       ; clk             ;
+;  B[30]    ; clk        ; 2.072  ; 2.072  ; Rise       ; clk             ;
+;  B[31]    ; clk        ; 2.151  ; 2.151  ; Rise       ; clk             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; A[*]      ; clk        ; 0.223  ; 0.223  ; Rise       ; clk             ;
+;  A[0]     ; clk        ; 0.223  ; 0.223  ; Rise       ; clk             ;
+;  A[1]     ; clk        ; -2.126 ; -2.126 ; Rise       ; clk             ;
+;  A[2]     ; clk        ; -2.182 ; -2.182 ; Rise       ; clk             ;
+;  A[3]     ; clk        ; -2.029 ; -2.029 ; Rise       ; clk             ;
+;  A[4]     ; clk        ; -2.030 ; -2.030 ; Rise       ; clk             ;
+;  A[5]     ; clk        ; -2.094 ; -2.094 ; Rise       ; clk             ;
+;  A[6]     ; clk        ; -2.132 ; -2.132 ; Rise       ; clk             ;
+;  A[7]     ; clk        ; -2.146 ; -2.146 ; Rise       ; clk             ;
+;  A[8]     ; clk        ; -2.104 ; -2.104 ; Rise       ; clk             ;
+;  A[9]     ; clk        ; -2.032 ; -2.032 ; Rise       ; clk             ;
+;  A[10]    ; clk        ; -2.430 ; -2.430 ; Rise       ; clk             ;
+;  A[11]    ; clk        ; -2.247 ; -2.247 ; Rise       ; clk             ;
+;  A[12]    ; clk        ; -2.131 ; -2.131 ; Rise       ; clk             ;
+;  A[13]    ; clk        ; -2.152 ; -2.152 ; Rise       ; clk             ;
+;  A[14]    ; clk        ; -1.973 ; -1.973 ; Rise       ; clk             ;
+;  A[15]    ; clk        ; -2.127 ; -2.127 ; Rise       ; clk             ;
+;  A[16]    ; clk        ; -1.978 ; -1.978 ; Rise       ; clk             ;
+;  A[17]    ; clk        ; -2.400 ; -2.400 ; Rise       ; clk             ;
+;  A[18]    ; clk        ; -1.978 ; -1.978 ; Rise       ; clk             ;
+;  A[19]    ; clk        ; -2.183 ; -2.183 ; Rise       ; clk             ;
+;  A[20]    ; clk        ; -1.892 ; -1.892 ; Rise       ; clk             ;
+;  A[21]    ; clk        ; -1.948 ; -1.948 ; Rise       ; clk             ;
+;  A[22]    ; clk        ; -2.195 ; -2.195 ; Rise       ; clk             ;
+;  A[23]    ; clk        ; -2.165 ; -2.165 ; Rise       ; clk             ;
+;  A[24]    ; clk        ; -2.460 ; -2.460 ; Rise       ; clk             ;
+;  A[25]    ; clk        ; -1.881 ; -1.881 ; Rise       ; clk             ;
+;  A[26]    ; clk        ; -2.143 ; -2.143 ; Rise       ; clk             ;
+;  A[27]    ; clk        ; -1.966 ; -1.966 ; Rise       ; clk             ;
+;  A[28]    ; clk        ; -2.146 ; -2.146 ; Rise       ; clk             ;
+;  A[29]    ; clk        ; -1.895 ; -1.895 ; Rise       ; clk             ;
+;  A[30]    ; clk        ; -2.019 ; -2.019 ; Rise       ; clk             ;
+;  A[31]    ; clk        ; -1.955 ; -1.955 ; Rise       ; clk             ;
+; B[*]      ; clk        ; 0.338  ; 0.338  ; Rise       ; clk             ;
+;  B[0]     ; clk        ; 0.338  ; 0.338  ; Rise       ; clk             ;
+;  B[1]     ; clk        ; -2.021 ; -2.021 ; Rise       ; clk             ;
+;  B[2]     ; clk        ; -2.144 ; -2.144 ; Rise       ; clk             ;
+;  B[3]     ; clk        ; -1.975 ; -1.975 ; Rise       ; clk             ;
+;  B[4]     ; clk        ; -2.081 ; -2.081 ; Rise       ; clk             ;
+;  B[5]     ; clk        ; -2.176 ; -2.176 ; Rise       ; clk             ;
+;  B[6]     ; clk        ; -2.158 ; -2.158 ; Rise       ; clk             ;
+;  B[7]     ; clk        ; -2.115 ; -2.115 ; Rise       ; clk             ;
+;  B[8]     ; clk        ; -2.079 ; -2.079 ; Rise       ; clk             ;
+;  B[9]     ; clk        ; -2.111 ; -2.111 ; Rise       ; clk             ;
+;  B[10]    ; clk        ; -2.101 ; -2.101 ; Rise       ; clk             ;
+;  B[11]    ; clk        ; -2.143 ; -2.143 ; Rise       ; clk             ;
+;  B[12]    ; clk        ; -2.173 ; -2.173 ; Rise       ; clk             ;
+;  B[13]    ; clk        ; -2.098 ; -2.098 ; Rise       ; clk             ;
+;  B[14]    ; clk        ; -2.203 ; -2.203 ; Rise       ; clk             ;
+;  B[15]    ; clk        ; -2.029 ; -2.029 ; Rise       ; clk             ;
+;  B[16]    ; clk        ; -2.185 ; -2.185 ; Rise       ; clk             ;
+;  B[17]    ; clk        ; -2.150 ; -2.150 ; Rise       ; clk             ;
+;  B[18]    ; clk        ; -2.138 ; -2.138 ; Rise       ; clk             ;
+;  B[19]    ; clk        ; -1.961 ; -1.961 ; Rise       ; clk             ;
+;  B[20]    ; clk        ; -2.315 ; -2.315 ; Rise       ; clk             ;
+;  B[21]    ; clk        ; -2.116 ; -2.116 ; Rise       ; clk             ;
+;  B[22]    ; clk        ; -2.100 ; -2.100 ; Rise       ; clk             ;
+;  B[23]    ; clk        ; -2.070 ; -2.070 ; Rise       ; clk             ;
+;  B[24]    ; clk        ; -1.971 ; -1.971 ; Rise       ; clk             ;
+;  B[25]    ; clk        ; -2.174 ; -2.174 ; Rise       ; clk             ;
+;  B[26]    ; clk        ; -1.976 ; -1.976 ; Rise       ; clk             ;
+;  B[27]    ; clk        ; -2.185 ; -2.185 ; Rise       ; clk             ;
+;  B[28]    ; clk        ; -2.105 ; -2.105 ; Rise       ; clk             ;
+;  B[29]    ; clk        ; -1.919 ; -1.919 ; Rise       ; clk             ;
+;  B[30]    ; clk        ; -1.952 ; -1.952 ; Rise       ; clk             ;
+;  B[31]    ; clk        ; -2.031 ; -2.031 ; Rise       ; clk             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 4.432 ; 4.432 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 4.214 ; 4.214 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 4.083 ; 4.083 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 4.424 ; 4.424 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 4.108 ; 4.108 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 4.025 ; 4.025 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 4.276 ; 4.276 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 4.339 ; 4.339 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 3.947 ; 3.947 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 3.965 ; 3.965 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 3.795 ; 3.795 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 4.053 ; 4.053 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 4.192 ; 4.192 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 3.963 ; 3.963 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 4.246 ; 4.246 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 3.992 ; 3.992 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 4.103 ; 4.103 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 4.232 ; 4.232 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 4.392 ; 4.392 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 4.411 ; 4.411 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 4.272 ; 4.272 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 4.125 ; 4.125 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 4.122 ; 4.122 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 4.343 ; 4.343 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 4.186 ; 4.186 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 4.147 ; 4.147 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 4.152 ; 4.152 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 4.173 ; 4.173 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 4.016 ; 4.016 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 4.023 ; 4.023 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 4.191 ; 4.191 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 4.098 ; 4.098 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 4.155 ; 4.155 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 4.432 ; 4.432 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 4.109 ; 4.109 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 4.242 ; 4.242 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 4.293 ; 4.293 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 4.067 ; 4.067 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 4.317 ; 4.317 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 4.090 ; 4.090 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 3.892 ; 3.892 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 4.087 ; 4.087 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 4.201 ; 4.201 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 3.837 ; 3.837 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 4.112 ; 4.112 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 4.174 ; 4.174 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 4.148 ; 4.148 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 4.161 ; 4.161 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 3.810 ; 3.810 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 4.062 ; 4.062 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 4.261 ; 4.261 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 4.251 ; 4.251 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 4.248 ; 4.248 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 4.397 ; 4.397 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 4.184 ; 4.184 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 4.060 ; 4.060 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 4.207 ; 4.207 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 4.070 ; 4.070 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 4.017 ; 4.017 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 3.795 ; 3.795 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 4.214 ; 4.214 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 4.083 ; 4.083 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 4.424 ; 4.424 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 4.108 ; 4.108 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 4.025 ; 4.025 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 4.276 ; 4.276 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 4.339 ; 4.339 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 3.947 ; 3.947 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 3.965 ; 3.965 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 3.795 ; 3.795 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 4.053 ; 4.053 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 4.192 ; 4.192 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 3.963 ; 3.963 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 4.246 ; 4.246 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 3.992 ; 3.992 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 4.103 ; 4.103 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 4.232 ; 4.232 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 4.392 ; 4.392 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 4.411 ; 4.411 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 4.272 ; 4.272 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 4.125 ; 4.125 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 4.122 ; 4.122 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 4.343 ; 4.343 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 4.186 ; 4.186 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 4.147 ; 4.147 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 4.152 ; 4.152 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 4.173 ; 4.173 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 4.016 ; 4.016 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 4.023 ; 4.023 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 4.191 ; 4.191 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 4.098 ; 4.098 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 4.155 ; 4.155 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 4.432 ; 4.432 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 4.109 ; 4.109 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 4.242 ; 4.242 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 4.293 ; 4.293 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 4.067 ; 4.067 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 4.317 ; 4.317 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 4.090 ; 4.090 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 3.892 ; 3.892 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 4.087 ; 4.087 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 4.201 ; 4.201 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 3.837 ; 3.837 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 4.112 ; 4.112 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 4.174 ; 4.174 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 4.148 ; 4.148 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 4.161 ; 4.161 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 3.810 ; 3.810 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 4.062 ; 4.062 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 4.261 ; 4.261 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 4.251 ; 4.251 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 4.248 ; 4.248 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 4.397 ; 4.397 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 4.184 ; 4.184 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 4.060 ; 4.060 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 4.207 ; 4.207 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 4.070 ; 4.070 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 4.017 ; 4.017 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                         ;
++------------------+-------+-------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 2.071 ; 0.427 ; N/A      ; N/A     ; 10.500              ;
+;  clk             ; 2.071 ; 0.427 ; N/A      ; N/A     ; 10.500              ;
+; Design-wide TNS  ; 0.0   ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  clk             ; 0.000 ; 0.000 ; N/A      ; N/A     ; 0.000               ;
++------------------+-------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; A[*]      ; clk        ; 4.741 ; 4.741 ; Rise       ; clk             ;
+;  A[0]     ; clk        ; 0.342 ; 0.342 ; Rise       ; clk             ;
+;  A[1]     ; clk        ; 4.089 ; 4.089 ; Rise       ; clk             ;
+;  A[2]     ; clk        ; 4.279 ; 4.279 ; Rise       ; clk             ;
+;  A[3]     ; clk        ; 3.927 ; 3.927 ; Rise       ; clk             ;
+;  A[4]     ; clk        ; 3.961 ; 3.961 ; Rise       ; clk             ;
+;  A[5]     ; clk        ; 4.078 ; 4.078 ; Rise       ; clk             ;
+;  A[6]     ; clk        ; 4.114 ; 4.114 ; Rise       ; clk             ;
+;  A[7]     ; clk        ; 4.230 ; 4.230 ; Rise       ; clk             ;
+;  A[8]     ; clk        ; 4.083 ; 4.083 ; Rise       ; clk             ;
+;  A[9]     ; clk        ; 3.946 ; 3.946 ; Rise       ; clk             ;
+;  A[10]    ; clk        ; 4.710 ; 4.710 ; Rise       ; clk             ;
+;  A[11]    ; clk        ; 4.364 ; 4.364 ; Rise       ; clk             ;
+;  A[12]    ; clk        ; 4.151 ; 4.151 ; Rise       ; clk             ;
+;  A[13]    ; clk        ; 4.150 ; 4.150 ; Rise       ; clk             ;
+;  A[14]    ; clk        ; 3.811 ; 3.811 ; Rise       ; clk             ;
+;  A[15]    ; clk        ; 4.175 ; 4.175 ; Rise       ; clk             ;
+;  A[16]    ; clk        ; 3.822 ; 3.822 ; Rise       ; clk             ;
+;  A[17]    ; clk        ; 4.484 ; 4.484 ; Rise       ; clk             ;
+;  A[18]    ; clk        ; 3.787 ; 3.787 ; Rise       ; clk             ;
+;  A[19]    ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  A[20]    ; clk        ; 3.700 ; 3.700 ; Rise       ; clk             ;
+;  A[21]    ; clk        ; 3.759 ; 3.759 ; Rise       ; clk             ;
+;  A[22]    ; clk        ; 4.247 ; 4.247 ; Rise       ; clk             ;
+;  A[23]    ; clk        ; 4.288 ; 4.288 ; Rise       ; clk             ;
+;  A[24]    ; clk        ; 4.741 ; 4.741 ; Rise       ; clk             ;
+;  A[25]    ; clk        ; 3.676 ; 3.676 ; Rise       ; clk             ;
+;  A[26]    ; clk        ; 4.231 ; 4.231 ; Rise       ; clk             ;
+;  A[27]    ; clk        ; 3.873 ; 3.873 ; Rise       ; clk             ;
+;  A[28]    ; clk        ; 4.120 ; 4.120 ; Rise       ; clk             ;
+;  A[29]    ; clk        ; 3.766 ; 3.766 ; Rise       ; clk             ;
+;  A[30]    ; clk        ; 3.961 ; 3.961 ; Rise       ; clk             ;
+;  A[31]    ; clk        ; 3.778 ; 3.778 ; Rise       ; clk             ;
+; B[*]      ; clk        ; 4.492 ; 4.492 ; Rise       ; clk             ;
+;  B[0]     ; clk        ; 0.097 ; 0.097 ; Rise       ; clk             ;
+;  B[1]     ; clk        ; 3.963 ; 3.963 ; Rise       ; clk             ;
+;  B[2]     ; clk        ; 4.145 ; 4.145 ; Rise       ; clk             ;
+;  B[3]     ; clk        ; 3.763 ; 3.763 ; Rise       ; clk             ;
+;  B[4]     ; clk        ; 4.048 ; 4.048 ; Rise       ; clk             ;
+;  B[5]     ; clk        ; 4.273 ; 4.273 ; Rise       ; clk             ;
+;  B[6]     ; clk        ; 4.148 ; 4.148 ; Rise       ; clk             ;
+;  B[7]     ; clk        ; 4.155 ; 4.155 ; Rise       ; clk             ;
+;  B[8]     ; clk        ; 4.054 ; 4.054 ; Rise       ; clk             ;
+;  B[9]     ; clk        ; 4.144 ; 4.144 ; Rise       ; clk             ;
+;  B[10]    ; clk        ; 4.065 ; 4.065 ; Rise       ; clk             ;
+;  B[11]    ; clk        ; 4.129 ; 4.129 ; Rise       ; clk             ;
+;  B[12]    ; clk        ; 4.204 ; 4.204 ; Rise       ; clk             ;
+;  B[13]    ; clk        ; 4.094 ; 4.094 ; Rise       ; clk             ;
+;  B[14]    ; clk        ; 4.317 ; 4.317 ; Rise       ; clk             ;
+;  B[15]    ; clk        ; 3.950 ; 3.950 ; Rise       ; clk             ;
+;  B[16]    ; clk        ; 4.223 ; 4.223 ; Rise       ; clk             ;
+;  B[17]    ; clk        ; 4.172 ; 4.172 ; Rise       ; clk             ;
+;  B[18]    ; clk        ; 4.157 ; 4.157 ; Rise       ; clk             ;
+;  B[19]    ; clk        ; 3.783 ; 3.783 ; Rise       ; clk             ;
+;  B[20]    ; clk        ; 4.492 ; 4.492 ; Rise       ; clk             ;
+;  B[21]    ; clk        ; 4.138 ; 4.138 ; Rise       ; clk             ;
+;  B[22]    ; clk        ; 4.095 ; 4.095 ; Rise       ; clk             ;
+;  B[23]    ; clk        ; 4.046 ; 4.046 ; Rise       ; clk             ;
+;  B[24]    ; clk        ; 3.888 ; 3.888 ; Rise       ; clk             ;
+;  B[25]    ; clk        ; 4.198 ; 4.198 ; Rise       ; clk             ;
+;  B[26]    ; clk        ; 3.809 ; 3.809 ; Rise       ; clk             ;
+;  B[27]    ; clk        ; 4.210 ; 4.210 ; Rise       ; clk             ;
+;  B[28]    ; clk        ; 4.077 ; 4.077 ; Rise       ; clk             ;
+;  B[29]    ; clk        ; 3.754 ; 3.754 ; Rise       ; clk             ;
+;  B[30]    ; clk        ; 3.789 ; 3.789 ; Rise       ; clk             ;
+;  B[31]    ; clk        ; 3.974 ; 3.974 ; Rise       ; clk             ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; A[*]      ; clk        ; 0.223  ; 0.223  ; Rise       ; clk             ;
+;  A[0]     ; clk        ; 0.223  ; 0.223  ; Rise       ; clk             ;
+;  A[1]     ; clk        ; -2.126 ; -2.126 ; Rise       ; clk             ;
+;  A[2]     ; clk        ; -2.182 ; -2.182 ; Rise       ; clk             ;
+;  A[3]     ; clk        ; -2.029 ; -2.029 ; Rise       ; clk             ;
+;  A[4]     ; clk        ; -2.030 ; -2.030 ; Rise       ; clk             ;
+;  A[5]     ; clk        ; -2.094 ; -2.094 ; Rise       ; clk             ;
+;  A[6]     ; clk        ; -2.132 ; -2.132 ; Rise       ; clk             ;
+;  A[7]     ; clk        ; -2.146 ; -2.146 ; Rise       ; clk             ;
+;  A[8]     ; clk        ; -2.104 ; -2.104 ; Rise       ; clk             ;
+;  A[9]     ; clk        ; -2.032 ; -2.032 ; Rise       ; clk             ;
+;  A[10]    ; clk        ; -2.430 ; -2.430 ; Rise       ; clk             ;
+;  A[11]    ; clk        ; -2.247 ; -2.247 ; Rise       ; clk             ;
+;  A[12]    ; clk        ; -2.131 ; -2.131 ; Rise       ; clk             ;
+;  A[13]    ; clk        ; -2.152 ; -2.152 ; Rise       ; clk             ;
+;  A[14]    ; clk        ; -1.973 ; -1.973 ; Rise       ; clk             ;
+;  A[15]    ; clk        ; -2.127 ; -2.127 ; Rise       ; clk             ;
+;  A[16]    ; clk        ; -1.978 ; -1.978 ; Rise       ; clk             ;
+;  A[17]    ; clk        ; -2.400 ; -2.400 ; Rise       ; clk             ;
+;  A[18]    ; clk        ; -1.978 ; -1.978 ; Rise       ; clk             ;
+;  A[19]    ; clk        ; -2.183 ; -2.183 ; Rise       ; clk             ;
+;  A[20]    ; clk        ; -1.892 ; -1.892 ; Rise       ; clk             ;
+;  A[21]    ; clk        ; -1.948 ; -1.948 ; Rise       ; clk             ;
+;  A[22]    ; clk        ; -2.195 ; -2.195 ; Rise       ; clk             ;
+;  A[23]    ; clk        ; -2.165 ; -2.165 ; Rise       ; clk             ;
+;  A[24]    ; clk        ; -2.460 ; -2.460 ; Rise       ; clk             ;
+;  A[25]    ; clk        ; -1.881 ; -1.881 ; Rise       ; clk             ;
+;  A[26]    ; clk        ; -2.143 ; -2.143 ; Rise       ; clk             ;
+;  A[27]    ; clk        ; -1.966 ; -1.966 ; Rise       ; clk             ;
+;  A[28]    ; clk        ; -2.146 ; -2.146 ; Rise       ; clk             ;
+;  A[29]    ; clk        ; -1.895 ; -1.895 ; Rise       ; clk             ;
+;  A[30]    ; clk        ; -2.019 ; -2.019 ; Rise       ; clk             ;
+;  A[31]    ; clk        ; -1.955 ; -1.955 ; Rise       ; clk             ;
+; B[*]      ; clk        ; 0.338  ; 0.338  ; Rise       ; clk             ;
+;  B[0]     ; clk        ; 0.338  ; 0.338  ; Rise       ; clk             ;
+;  B[1]     ; clk        ; -2.021 ; -2.021 ; Rise       ; clk             ;
+;  B[2]     ; clk        ; -2.144 ; -2.144 ; Rise       ; clk             ;
+;  B[3]     ; clk        ; -1.975 ; -1.975 ; Rise       ; clk             ;
+;  B[4]     ; clk        ; -2.081 ; -2.081 ; Rise       ; clk             ;
+;  B[5]     ; clk        ; -2.176 ; -2.176 ; Rise       ; clk             ;
+;  B[6]     ; clk        ; -2.158 ; -2.158 ; Rise       ; clk             ;
+;  B[7]     ; clk        ; -2.115 ; -2.115 ; Rise       ; clk             ;
+;  B[8]     ; clk        ; -2.079 ; -2.079 ; Rise       ; clk             ;
+;  B[9]     ; clk        ; -2.111 ; -2.111 ; Rise       ; clk             ;
+;  B[10]    ; clk        ; -2.101 ; -2.101 ; Rise       ; clk             ;
+;  B[11]    ; clk        ; -2.143 ; -2.143 ; Rise       ; clk             ;
+;  B[12]    ; clk        ; -2.173 ; -2.173 ; Rise       ; clk             ;
+;  B[13]    ; clk        ; -2.098 ; -2.098 ; Rise       ; clk             ;
+;  B[14]    ; clk        ; -2.203 ; -2.203 ; Rise       ; clk             ;
+;  B[15]    ; clk        ; -2.029 ; -2.029 ; Rise       ; clk             ;
+;  B[16]    ; clk        ; -2.185 ; -2.185 ; Rise       ; clk             ;
+;  B[17]    ; clk        ; -2.150 ; -2.150 ; Rise       ; clk             ;
+;  B[18]    ; clk        ; -2.138 ; -2.138 ; Rise       ; clk             ;
+;  B[19]    ; clk        ; -1.961 ; -1.961 ; Rise       ; clk             ;
+;  B[20]    ; clk        ; -2.315 ; -2.315 ; Rise       ; clk             ;
+;  B[21]    ; clk        ; -2.116 ; -2.116 ; Rise       ; clk             ;
+;  B[22]    ; clk        ; -2.100 ; -2.100 ; Rise       ; clk             ;
+;  B[23]    ; clk        ; -2.070 ; -2.070 ; Rise       ; clk             ;
+;  B[24]    ; clk        ; -1.971 ; -1.971 ; Rise       ; clk             ;
+;  B[25]    ; clk        ; -2.174 ; -2.174 ; Rise       ; clk             ;
+;  B[26]    ; clk        ; -1.976 ; -1.976 ; Rise       ; clk             ;
+;  B[27]    ; clk        ; -2.185 ; -2.185 ; Rise       ; clk             ;
+;  B[28]    ; clk        ; -2.105 ; -2.105 ; Rise       ; clk             ;
+;  B[29]    ; clk        ; -1.919 ; -1.919 ; Rise       ; clk             ;
+;  B[30]    ; clk        ; -1.952 ; -1.952 ; Rise       ; clk             ;
+;  B[31]    ; clk        ; -2.031 ; -2.031 ; Rise       ; clk             ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 8.028 ; 8.028 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 7.547 ; 7.547 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 7.302 ; 7.302 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 7.988 ; 7.988 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 7.439 ; 7.439 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 7.255 ; 7.255 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 7.548 ; 7.548 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 7.829 ; 7.829 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 7.947 ; 7.947 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 7.168 ; 7.168 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 7.193 ; 7.193 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 6.733 ; 6.733 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 7.241 ; 7.241 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 7.524 ; 7.524 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 7.196 ; 7.196 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 7.627 ; 7.627 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 7.227 ; 7.227 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 7.426 ; 7.426 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 7.601 ; 7.601 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 7.889 ; 7.889 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 7.948 ; 7.948 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 7.620 ; 7.620 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 7.322 ; 7.322 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 7.309 ; 7.309 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 7.826 ; 7.826 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 7.509 ; 7.509 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 7.452 ; 7.452 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 7.460 ; 7.460 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 7.483 ; 7.483 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 7.225 ; 7.225 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 7.083 ; 7.083 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 7.525 ; 7.525 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 7.295 ; 7.295 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 8.028 ; 8.028 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 7.324 ; 7.324 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 7.517 ; 7.517 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 7.766 ; 7.766 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 7.520 ; 7.520 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 7.258 ; 7.258 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 7.765 ; 7.765 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 7.427 ; 7.427 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 6.962 ; 6.962 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 7.282 ; 7.282 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 7.544 ; 7.544 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 6.782 ; 6.782 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 7.917 ; 7.917 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 7.448 ; 7.448 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 7.597 ; 7.597 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 7.463 ; 7.463 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 7.465 ; 7.465 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 6.754 ; 6.754 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 7.518 ; 7.518 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 7.254 ; 7.254 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 7.704 ; 7.704 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 7.685 ; 7.685 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 7.920 ; 7.920 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 7.682 ; 7.682 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 7.462 ; 7.462 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 7.929 ; 7.929 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 7.503 ; 7.503 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 7.407 ; 7.407 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 7.526 ; 7.526 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 7.423 ; 7.423 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 7.352 ; 7.352 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; Result[*]   ; clk        ; 3.795 ; 3.795 ; Rise       ; clk             ;
+;  Result[0]  ; clk        ; 4.214 ; 4.214 ; Rise       ; clk             ;
+;  Result[1]  ; clk        ; 4.083 ; 4.083 ; Rise       ; clk             ;
+;  Result[2]  ; clk        ; 4.424 ; 4.424 ; Rise       ; clk             ;
+;  Result[3]  ; clk        ; 4.108 ; 4.108 ; Rise       ; clk             ;
+;  Result[4]  ; clk        ; 4.025 ; 4.025 ; Rise       ; clk             ;
+;  Result[5]  ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[6]  ; clk        ; 4.276 ; 4.276 ; Rise       ; clk             ;
+;  Result[7]  ; clk        ; 4.339 ; 4.339 ; Rise       ; clk             ;
+;  Result[8]  ; clk        ; 3.947 ; 3.947 ; Rise       ; clk             ;
+;  Result[9]  ; clk        ; 3.965 ; 3.965 ; Rise       ; clk             ;
+;  Result[10] ; clk        ; 3.795 ; 3.795 ; Rise       ; clk             ;
+;  Result[11] ; clk        ; 4.053 ; 4.053 ; Rise       ; clk             ;
+;  Result[12] ; clk        ; 4.192 ; 4.192 ; Rise       ; clk             ;
+;  Result[13] ; clk        ; 3.963 ; 3.963 ; Rise       ; clk             ;
+;  Result[14] ; clk        ; 4.246 ; 4.246 ; Rise       ; clk             ;
+;  Result[15] ; clk        ; 3.992 ; 3.992 ; Rise       ; clk             ;
+;  Result[16] ; clk        ; 4.103 ; 4.103 ; Rise       ; clk             ;
+;  Result[17] ; clk        ; 4.232 ; 4.232 ; Rise       ; clk             ;
+;  Result[18] ; clk        ; 4.392 ; 4.392 ; Rise       ; clk             ;
+;  Result[19] ; clk        ; 4.411 ; 4.411 ; Rise       ; clk             ;
+;  Result[20] ; clk        ; 4.272 ; 4.272 ; Rise       ; clk             ;
+;  Result[21] ; clk        ; 4.125 ; 4.125 ; Rise       ; clk             ;
+;  Result[22] ; clk        ; 4.122 ; 4.122 ; Rise       ; clk             ;
+;  Result[23] ; clk        ; 4.343 ; 4.343 ; Rise       ; clk             ;
+;  Result[24] ; clk        ; 4.186 ; 4.186 ; Rise       ; clk             ;
+;  Result[25] ; clk        ; 4.147 ; 4.147 ; Rise       ; clk             ;
+;  Result[26] ; clk        ; 4.152 ; 4.152 ; Rise       ; clk             ;
+;  Result[27] ; clk        ; 4.173 ; 4.173 ; Rise       ; clk             ;
+;  Result[28] ; clk        ; 4.016 ; 4.016 ; Rise       ; clk             ;
+;  Result[29] ; clk        ; 4.023 ; 4.023 ; Rise       ; clk             ;
+;  Result[30] ; clk        ; 4.191 ; 4.191 ; Rise       ; clk             ;
+;  Result[31] ; clk        ; 4.098 ; 4.098 ; Rise       ; clk             ;
+;  Result[32] ; clk        ; 4.155 ; 4.155 ; Rise       ; clk             ;
+;  Result[33] ; clk        ; 4.432 ; 4.432 ; Rise       ; clk             ;
+;  Result[34] ; clk        ; 4.109 ; 4.109 ; Rise       ; clk             ;
+;  Result[35] ; clk        ; 4.242 ; 4.242 ; Rise       ; clk             ;
+;  Result[36] ; clk        ; 4.293 ; 4.293 ; Rise       ; clk             ;
+;  Result[37] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[38] ; clk        ; 4.067 ; 4.067 ; Rise       ; clk             ;
+;  Result[39] ; clk        ; 4.317 ; 4.317 ; Rise       ; clk             ;
+;  Result[40] ; clk        ; 4.090 ; 4.090 ; Rise       ; clk             ;
+;  Result[41] ; clk        ; 3.892 ; 3.892 ; Rise       ; clk             ;
+;  Result[42] ; clk        ; 4.087 ; 4.087 ; Rise       ; clk             ;
+;  Result[43] ; clk        ; 4.201 ; 4.201 ; Rise       ; clk             ;
+;  Result[44] ; clk        ; 3.837 ; 3.837 ; Rise       ; clk             ;
+;  Result[45] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[46] ; clk        ; 4.112 ; 4.112 ; Rise       ; clk             ;
+;  Result[47] ; clk        ; 4.174 ; 4.174 ; Rise       ; clk             ;
+;  Result[48] ; clk        ; 4.148 ; 4.148 ; Rise       ; clk             ;
+;  Result[49] ; clk        ; 4.161 ; 4.161 ; Rise       ; clk             ;
+;  Result[50] ; clk        ; 3.810 ; 3.810 ; Rise       ; clk             ;
+;  Result[51] ; clk        ; 4.195 ; 4.195 ; Rise       ; clk             ;
+;  Result[52] ; clk        ; 4.062 ; 4.062 ; Rise       ; clk             ;
+;  Result[53] ; clk        ; 4.261 ; 4.261 ; Rise       ; clk             ;
+;  Result[54] ; clk        ; 4.251 ; 4.251 ; Rise       ; clk             ;
+;  Result[55] ; clk        ; 4.377 ; 4.377 ; Rise       ; clk             ;
+;  Result[56] ; clk        ; 4.248 ; 4.248 ; Rise       ; clk             ;
+;  Result[57] ; clk        ; 4.156 ; 4.156 ; Rise       ; clk             ;
+;  Result[58] ; clk        ; 4.397 ; 4.397 ; Rise       ; clk             ;
+;  Result[59] ; clk        ; 4.184 ; 4.184 ; Rise       ; clk             ;
+;  Result[60] ; clk        ; 4.060 ; 4.060 ; Rise       ; clk             ;
+;  Result[61] ; clk        ; 4.207 ; 4.207 ; Rise       ; clk             ;
+;  Result[62] ; clk        ; 4.070 ; 4.070 ; Rise       ; clk             ;
+;  Result[63] ; clk        ; 4.017 ; 4.017 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Transfers                                                       ;
++------------+----------+--------------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths     ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+--------------+----------+----------+----------+
+; clk        ; clk      ; > 2147483647 ; 0        ; 0        ; 0        ;
++------------+----------+--------------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-----------------------------------------------------------------------+
+; Hold Transfers                                                        ;
++------------+----------+--------------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths     ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+--------------+----------+----------+----------+
+; clk        ; clk      ; > 2147483647 ; 0        ; 0        ; 0        ;
++------------+----------+--------------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 65    ; 65   ;
+; Unconstrained Input Port Paths  ; 192   ; 192  ;
+; Unconstrained Output Ports      ; 64    ; 64   ;
+; Unconstrained Output Port Paths ; 64    ; 64   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Mon Aug 24 17:02:24 2026
+Info: Command: quartus_sta dadda -c dadda
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (332104): Reading SDC File: 'dadda.sdc'
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Info (332146): Worst-case setup slack is 2.071
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     2.071         0.000 clk 
+Info (332146): Worst-case hold slack is 0.941
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.941         0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 10.500
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    10.500         0.000 clk 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332146): Worst-case setup slack is 13.856
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    13.856         0.000 clk 
+Info (332146): Worst-case hold slack is 0.427
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.427         0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 10.500
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    10.500         0.000 clk 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4597 megabytes
+    Info: Processing ended: Mon Aug 24 17:02:25 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

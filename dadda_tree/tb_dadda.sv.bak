@@ -1,0 +1,126 @@
+`timescale 1ns/1ps
+
+module tb_dadda;
+
+reg  [15:0] A, B;
+wire [31:0] Result;
+
+dadda DUT (
+    .A(A),
+    .B(B),
+    .Result(Result)
+);
+
+integer i;
+integer Error;
+reg [31:0] Expected;
+
+initial begin
+    Error = 0;
+
+    // ==============================
+    // Test các giá tr? c? ??nh
+    // ==============================
+
+    // Test 1: 0 * 0
+    A = 16'd0;
+    B = 16'd0;
+    #1;
+
+    Expected = A * B;
+
+    if (Result !== Expected) begin
+        $display("ERROR: A=%h B=%h Result=%h Expected=%h",
+                 A, B, Result, Expected);
+        Error = Error + 1;
+    end
+
+    // Test 2: 3 * 5
+    A = 16'd3;
+    B = 16'd5;
+    #1;
+
+    Expected = A * B;
+
+    if (Result !== Expected) begin
+        $display("ERROR: A=%h B=%h Result=%h Expected=%h",
+                 A, B, Result, Expected);
+        Error = Error + 1;
+    end
+
+    // Test 3: 255 * 255
+    A = 16'd255;
+    B = 16'd255;
+    #1;
+
+    Expected = A * B;
+
+    if (Result !== Expected) begin
+        $display("ERROR: A=%h B=%h Result=%h Expected=%h",
+                 A, B, Result, Expected);
+        Error = Error + 1;
+    end
+
+    // Test 4: FFFF * FFFF
+    A = 16'hFFFF;
+    B = 16'hFFFF;
+    #1;
+
+    Expected = A * B;
+
+    if (Result !== Expected) begin
+        $display("ERROR: A=%h B=%h Result=%h Expected=%h",
+                 A, B, Result, Expected);
+        Error = Error + 1;
+    end
+
+
+    // ==============================
+    // Random test: 100000 phép tính
+    // ==============================
+
+    for (i = 0; i < 100000; i = i + 1) begin
+
+        A = $random;
+        B = $random;
+
+        #1;
+
+        Expected = A * B;
+
+        if (Result !== Expected) begin
+
+            $display("ERROR: A=%h B=%h Result=%h Expected=%h",
+                     A, B, Result, Expected);
+
+            Error = Error + 1;
+
+        end
+
+    end
+
+
+    // ==============================
+    // K?t qu?
+    // ==============================
+
+    if (Error == 0) begin
+
+        $display("================================");
+        $display("DADDA 16x16: PASS 100000 TESTS");
+        $display("================================");
+
+    end
+    else begin
+
+        $display("================================");
+        $display("DADDA 16x16: FAIL - %0d ERRORS", Error);
+        $display("================================");
+
+    end
+
+    $finish;
+
+end
+
+endmodule

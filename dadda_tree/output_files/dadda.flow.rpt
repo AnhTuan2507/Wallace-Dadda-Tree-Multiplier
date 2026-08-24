@@ -1,0 +1,139 @@
+Flow report for dadda
+Mon Aug 24 17:02:27 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------------------------------------------------+
+; Flow Summary                                                                         ;
++------------------------------------+-------------------------------------------------+
+; Flow Status                        ; Successful - Mon Aug 24 17:02:27 2026           ;
+; Quartus II 64-Bit Version          ; 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition ;
+; Revision Name                      ; dadda                                           ;
+; Top-level Entity Name              ; dadda32x32_ff                                   ;
+; Family                             ; Cyclone II                                      ;
+; Device                             ; EP2C35F672C6                                    ;
+; Timing Models                      ; Final                                           ;
+; Total logic elements               ; 3,452 / 33,216 ( 10 % )                         ;
+;     Total combinational functions  ; 3,441 / 33,216 ( 10 % )                         ;
+;     Dedicated logic registers      ; 128 / 33,216 ( < 1 % )                          ;
+; Total registers                    ; 128                                             ;
+; Total pins                         ; 130 / 475 ( 27 % )                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0 / 483,840 ( 0 % )                             ;
+; Embedded Multiplier 9-bit elements ; 0 / 70 ( 0 % )                                  ;
+; Total PLLs                         ; 0 / 4 ( 0 % )                                   ;
++------------------------------------+-------------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 08/24/2026 17:01:29 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; dadda               ;
++-------------------+---------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                  ;
++-----------------------------------------+---------------------------------------+--------------------------------+---------------+----------------+
+; Assignment Name                         ; Value                                 ; Default Value                  ; Entity Name   ; Section Id     ;
++-----------------------------------------+---------------------------------------+--------------------------------+---------------+----------------+
+; COMPILER_SIGNATURE_ID                   ; 136411536182564.178756568924324       ; --                             ; --            ; --             ;
+; EDA_GENERATE_FUNCTIONAL_NETLIST         ; Off                                   ; --                             ; --            ; eda_simulation ;
+; EDA_OUTPUT_DATA_FORMAT                  ; Verilog Hdl                           ; --                             ; --            ; eda_simulation ;
+; EDA_SIMULATION_TOOL                     ; ModelSim-Altera (Verilog)             ; <None>                         ; --            ; --             ;
+; EDA_TIME_SCALE                          ; 1 ps                                  ; --                             ; --            ; eda_simulation ;
+; FITTER_EFFORT                           ; Standard Fit                          ; Auto Fit                       ; --            ; --             ;
+; MAX_CORE_JUNCTION_TEMP                  ; 85                                    ; --                             ; --            ; --             ;
+; MIN_CORE_JUNCTION_TEMP                  ; 0                                     ; --                             ; --            ; --             ;
+; OPTIMIZE_HOLD_TIMING                    ; All Paths                             ; IO Paths and Minimum TPD Paths ; --            ; --             ;
+; PARTITION_COLOR                         ; 16764057                              ; --                             ; dadda32x32_ff ; Top            ;
+; PARTITION_FITTER_PRESERVATION_LEVEL     ; PLACEMENT_AND_ROUTING                 ; --                             ; dadda32x32_ff ; Top            ;
+; PARTITION_NETLIST_TYPE                  ; SOURCE                                ; --                             ; dadda32x32_ff ; Top            ;
+; PHYSICAL_SYNTHESIS_COMBO_LOGIC          ; On                                    ; Off                            ; --            ; --             ;
+; PHYSICAL_SYNTHESIS_COMBO_LOGIC_FOR_AREA ; On                                    ; Off                            ; --            ; --             ;
+; PHYSICAL_SYNTHESIS_EFFORT               ; Extra                                 ; Normal                         ; --            ; --             ;
+; PHYSICAL_SYNTHESIS_REGISTER_DUPLICATION ; On                                    ; Off                            ; --            ; --             ;
+; PHYSICAL_SYNTHESIS_REGISTER_RETIMING    ; On                                    ; Off                            ; --            ; --             ;
+; POWER_BOARD_THERMAL_MODEL               ; None (CONSERVATIVE)                   ; --                             ; --            ; --             ;
+; POWER_PRESET_COOLING_SOLUTION           ; 23 MM HEAT SINK WITH 200 LFPM AIRFLOW ; --                             ; --            ; --             ;
+; PROJECT_OUTPUT_DIRECTORY                ; output_files                          ; --                             ; --            ; --             ;
+; TOP_LEVEL_ENTITY                        ; dadda32x32_ff                         ; dadda                          ; --            ; --             ;
++-----------------------------------------+---------------------------------------+--------------------------------+---------------+----------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                             ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name               ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis      ; 00:00:09     ; 1.0                     ; 4607 MB             ; 00:00:10                           ;
+; Fitter                    ; 00:00:39     ; 1.0                     ; 4933 MB             ; 00:00:37                           ;
+; Assembler                 ; 00:00:01     ; 1.0                     ; 4589 MB             ; 00:00:01                           ;
+; TimeQuest Timing Analyzer ; 00:00:01     ; 1.0                     ; 4597 MB             ; 00:00:01                           ;
+; EDA Netlist Writer        ; 00:00:01     ; 1.0                     ; 4554 MB             ; 00:00:01                           ;
+; Total                     ; 00:00:51     ; --                      ; --                  ; 00:00:50                           ;
++---------------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                        ;
++---------------------------+------------------+-----------+------------+----------------+
+; Module Name               ; Machine Hostname ; OS Name   ; OS Version ; Processor type ;
++---------------------------+------------------+-----------+------------+----------------+
+; Analysis & Synthesis      ; DESKTOP-47LNL1B  ; Windows 7 ; 6.2        ; x86_64         ;
+; Fitter                    ; DESKTOP-47LNL1B  ; Windows 7 ; 6.2        ; x86_64         ;
+; Assembler                 ; DESKTOP-47LNL1B  ; Windows 7 ; 6.2        ; x86_64         ;
+; TimeQuest Timing Analyzer ; DESKTOP-47LNL1B  ; Windows 7 ; 6.2        ; x86_64         ;
+; EDA Netlist Writer        ; DESKTOP-47LNL1B  ; Windows 7 ; 6.2        ; x86_64         ;
++---------------------------+------------------+-----------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off dadda -c dadda
+quartus_fit --read_settings_files=off --write_settings_files=off dadda -c dadda
+quartus_asm --read_settings_files=off --write_settings_files=off dadda -c dadda
+quartus_sta dadda -c dadda
+quartus_eda --read_settings_files=off --write_settings_files=off dadda -c dadda
+
+
+
